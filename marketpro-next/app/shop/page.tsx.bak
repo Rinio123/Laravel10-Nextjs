@@ -1,0 +1,519 @@
+"use client";
+
+import React, { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { useSearchParams } from "next/navigation";
+
+import FullHeader from "@/components/FullHeader";
+import BenefitsStrip from "@/components/BenefitsStrip";
+
+/* =======================
+   Types API MỚI (http://localhost:8000/api/sanphams-all)
+======================= */
+type ApiProduct = {
+  id: number;
+  ten: string;
+  slug: string;
+  hinh_anh: string; // TÊN FILE (không có path)
+  rating: {
+    average: number;
+    count: number;
+  };
+  luotxem: number;
+  sold: {
+    total_sold: number;
+    total_quantity: number;
+  };
+  gia: {
+    current: number;
+    before_discount: number;
+    discount_percent: number;
+  };
+  trangthai: {
+    active: string;
+    in_stock: boolean;
+  };
+};
+
+type DanhMuc = {
+  id: number;
+  ten: string;
+  slug: string;
+  logo: string;
+  parent: string;
+  trangthai: string;
+  tong_sanpham: number;
+};
+
+type ThuongHieu = {
+  id: number;
+  ten: string;
+};
+
+type PriceRange = {
+  label: string;
+  min: number;
+  max: number | null;
+};
+
+type ApiResponse = {
+  status: boolean;
+  message: string;
+  filters: {
+    danhmucs: DanhMuc[];
+    price_ranges: PriceRange[];
+    thuonghieus: ThuongHieu[];
+  };
+  data: ApiProduct[];
+};
+
+/* =======================
+   Helpers
+======================= */
+const toImagePath = (filename: string) => {
+  if (!filename) return "/assets/images/thumbs/product-two-img7.png";
+  // Nếu đã có "assets/images/thumbs/" thì giữ nguyên
+  if (filename.startsWith("assets/") || filename.startsWith("/assets/")) {
+    return filename.startsWith("/") ? filename : `/${filename}`;
+  }
+  // Ngược lại thêm prefix
+  return `/assets/images/thumbs/${filename}`;
+};
+
+const toHref = (slug: string) => `/san-pham/${slug}`;/* =======================
+   Page
+======================= */
+export default function Page() {
+  const searchParams = useSearchParams();
+
+  // ===== ADDED: base API & đọc mọi tham số query =====
+  const API = process.env.NEXT_PUBLIC_SERVER_API || "http://localhost:4000";
+
+  // GIỮ TƯƠNG THÍCH CŨ: view=hot  → source=hot_sales (không phá link cũ)
+  const source = (searchParams.get("source") || (searchParams.get("view") === "hot" ? "hot_sales" : "")).toLowerCase(); // ADDED
+  const category = (searchParams.get("category") || "").toLowerCase();   // ADDED
+  const brand = (searchParams.get("brand") || "").toLowerCase();      // ADDED
+  const q = searchParams.get("q") || "";                          // ADDED
+  const sort = (searchParams.get("sort") || "popular").toLowerCase();// ADDED
+  const filter = (searchParams.get("filter") || (searchParams.get("sort") || "popular")).toLowerCase();
+  const userId = searchParams.get("user_id") || "";
+
+  const page = Number(searchParams.get("page") || 1) || 1;           // ADDED
+  const perPage = Number(searchParams.get("per_page") || 20) || 20;     // CHANGED (giữ default 20 nhưng hỗ trợ query)
+
+  // ADDED: hàm dựng URL theo ngữ cảnh (selection hoặc all)
+  const buildUrl = () => {
+    if (source === "hot_sales" || source === "recommend" || source === "best_products") {
+      const p = new URLSearchParams({
+        selection: source,
+        per_page: String(perPage),
+        page: String(page),
+        sort,
+      });
+      return `${API}/api/sanphams-selection?${p.toString()}`;
+    }
+    const p = new URLSearchParams({
+      filter,                     // popular|latest|trending|matches
+      per_page: String(perPage),
+      page: String(page),
+    });
+    if (q) p.set("q", q);
+    if (category) p.set("category", category);
+    if (brand) p.set("brand", brand);
+    if (filter === "matches" && userId) p.set("user_id", userId); // matches có thể cần user_id
+
+    return `${API}/api/sanphams?${p.toString()}`;
+  };
+
+  // ADDED: tiêu đề breadcrumb theo ngữ cảnh
+  const pageTitle =
+    source === "hot_sales" || searchParams.get("view") === "hot"
+      ? "Sản phẩm HOT (bán chạy & giảm giá)"
+      : source === "recommend"
+        ? "Có thể bạn quan tâm"
+        : category
+          ? `Danh mục: ${category}`
+          : brand
+            ? `Thương hiệu: ${brand}`
+            : q
+              ? `Kết quả cho “${q}”`
+              : "Danh sách sản phẩm";
+  // ===== /ADDED =====
+
+  const [loading, setLoading] = useState(true);
+  const [items, setItems] = useState<ApiProduct[]>([]);
+
+  // ===== CHANGED: fetch theo buildUrl() (không đụng URL cũ) =====
+  useEffect(() => {
+    let mounted = true;
+    const url = buildUrl();
+
+    console.log("🔍 Fetching from:", url);
+
+    fetch(url, { headers: { Accept: "application/json" } })
+      .then((r) => r.json())
+      .then((res) => {
+        if (!mounted) return;
+        console.log("📦 API Response:", res);
+
+        // dữ liệu có thể nằm ở data[] hoặc data.data[] (paginate)
+        const data = Array.isArray(res?.data) ? res.data : res?.data?.data;
+        console.log("✅ Products parsed:", data?.length, "products");
+
+        if (Array.isArray(data) && data.length > 0) {
+          console.log("📊 First product RAW:", JSON.stringify(data[0], null, 2));
+          console.log("� Keys of first product:", Object.keys(data[0]));
+          setItems(data as ApiProduct[]);
+        }
+      })
+      .catch((err) => {
+        console.error("❌ Fetch error:", err);
+      })
+      .finally(() => mounted && setLoading(false));
+
+    return () => {
+      mounted = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [source, category, brand, q, sort, page, perPage, filter, userId]);
+  // ===== /CHANGED =====
+
+  // ===== CHANGED: sort hiểu 4 tiêu chí + giữ logic HOT cũ =====
+  const sorted = useMemo(() => {
+    const arr = [...items];
+
+    // Lấy discount percent
+    const getDiscount = (p: ApiProduct) => {
+      const bt = p.bienthes?.[0];
+      if (!bt) return 0;
+      const gia = parseFloat(bt.gia || "0");
+      const giagiam = parseFloat(bt.giagiam || "0");
+      return gia > 0 ? Math.round(((gia - giagiam) / gia) * 100) : 0;
+    };
+
+    // Lấy rating trung bình
+    const getAvgRating = (p: ApiProduct) => {
+      if (!p.danhgias || p.danhgias.length === 0) return 0;
+      const sum = p.danhgias.reduce((s, r) => s + (r.diem || 0), 0);
+      return Math.round((sum / p.danhgias.length) * 10) / 10;
+    };
+
+    const cmpHot = (a: ApiProduct, b: ApiProduct) => {
+      const discA = getDiscount(a);
+      const discB = getDiscount(b);
+      if (discB !== discA) return discB - discA;
+      const viewsA = a.luotxem || 0;
+      const viewsB = b.luotxem || 0;
+      if (viewsB !== viewsA) return viewsB - viewsA;
+      return getAvgRating(b) - getAvgRating(a);
+    };
+
+    const cmpPopular = (a: ApiProduct, b: ApiProduct) => (b.luotxem || 0) - (a.luotxem || 0);
+    const cmpLatest = (a: ApiProduct, b: ApiProduct) => (Number(b.id) || 0) - (Number(a.id) || 0);
+    const cmpTrending = (a: ApiProduct, b: ApiProduct) => (b.luotxem || 0) - (a.luotxem || 0);
+    const cmpMatches = (a: ApiProduct, b: ApiProduct) => {
+      const d = getDiscount(b) - getDiscount(a);
+      if (d !== 0) return d;
+      return getAvgRating(b) - getAvgRating(a);
+    };
+
+    // Nếu là HOT (giữ tương thích cũ): sort=popular => cmpHot
+    if (source === "hot_sales" || searchParams.get("view") === "hot") {
+      if (sort === "popular") arr.sort(cmpHot);
+      else if (sort === "latest") arr.sort(cmpLatest);
+      else if (sort === "trending") arr.sort(cmpTrending);
+      else if (sort === "matches") arr.sort(cmpMatches);
+      return arr;
+    }
+
+    // Các trường hợp khác theo sort chung
+    switch (sort) {
+      case "latest": arr.sort(cmpLatest); break;
+      case "trending": arr.sort(cmpTrending); break;
+      case "matches": arr.sort(cmpMatches); break;
+      default: arr.sort(cmpPopular); break;
+    }
+    return arr;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [items, source, sort]);
+  // ===== /CHANGED =====
+
+  return (
+    <>
+      {/* Header */}
+      <FullHeader showTopNav={false} showCategoriesBar={false} />
+
+      {/* Breadcrumb */}
+      <div className="breadcrumb mb-0 pt-40 bg-main-two-60">
+        <div className="container container-lg">
+          <div className="breadcrumb-wrapper flex-between flex-wrap gap-16">
+            <h6 className="mb-0">{pageTitle}</h6>
+          </div>
+        </div>
+      </div>
+
+      <section className="shop py-40 pb-0 fix-scale-100">
+        <div className="container container-lg">
+          <div className="row">
+            {/* Sidebar Start */}
+            <div className="col-lg-3">
+              <form className="shop-sidebar" action="san-pham" method="get">
+                <button
+                  type="button"
+                  className="shop-sidebar__close d-lg-none d-flex w-32 h-32 flex-center border border-gray-100 rounded-circle hover-bg-main-600 position-absolute inset-inline-end-0 me-10 mt-8 hover-text-white hover-border-main-600"
+                  aria-label="Close sidebar"
+                >
+                  <i className="ph ph-x"></i>
+                </button>
+
+                {/* Danh mục sản phẩm */}
+                <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                  <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-16">Danh mục sản phẩm</h6>
+                  <ul className="max-h-540 overflow-y-auto scroll-sm">
+                    {[
+                      { id: "danhmuc-1", value: "suc-khoe", label: "Sức khỏe", count: 5 },
+                      { id: "danhmuc-2", value: "thuc-pham-chuc-nang", label: "Thực phẩm chức năng", count: 3 },
+                      { id: "danhmuc-3", value: "cham-soc-ca-nhan", label: "Chăm sóc cá nhân", count: 1 },
+                      { id: "danhmuc-4", value: "lam-dep", label: "Làm đẹp", count: 3 },
+                      { id: "danhmuc-5", value: "dien-may", label: "Điện máy", count: 0 },
+                      { id: "danhmuc-6", value: "thiet-bi-y-te", label: "Thiết bị y tế", count: 5 },
+                      { id: "danhmuc-7", value: "bach-hoa", label: "Bách hóa", count: 7 },
+                      { id: "danhmuc-8", value: "noi-that-trang-tri", label: "Nội thất - Trang trí", count: 0 },
+                      { id: "danhmuc-9", value: "me-va-be", label: "Mẹ & bé", count: 0 },
+                      { id: "danhmuc-10", value: "thoi-trang", label: "Thời trang", count: 0 },
+                      { id: "danhmuc-11", value: "thuc-pham-do-an", label: "Thực phẩm - đồ ăn", count: 2 },
+                    ].map((cat) => (
+                      <li className="mb-20" key={cat.id}>
+                        <div className="form-check common-check common-radio">
+                          <input className="form-check-input" type="radio" name="danhmuc" id={cat.id} value={cat.value} />
+                          <label className="form-check-label" htmlFor={cat.id}>
+                            {cat.label} ({cat.count})
+                          </label>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Lọc theo giá tiền */}
+                <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                  <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-24">Lọc theo giá tiền</h6>
+                  <ul className="max-h-540 overflow-y-auto scroll-sm">
+                    {[
+                      { id: "low100", value: "low100", label: "Dưới 100.000đ" },
+                      { id: "100-200", value: "to200", label: "100.000đ - 200.000đ" },
+                      { id: "200-300", value: "to300", label: "200.000đ - 300.000đ" },
+                      { id: "300-500", value: "to500", label: "300.000đ - 500.000đ" },
+                      { id: "500-700", value: "to700", label: "500.000đ - 700.000đ" },
+                      { id: "700-1000", value: "to1000", label: "700.000đ - 1.000.000đ" },
+                      { id: "high1000", value: "high1000", label: "Trên 1.000.000đ" },
+                    ].map((price) => (
+                      <li className="mb-24" key={price.id}>
+                        <div className="form-check common-check common-radio">
+                          <input className="form-check-input" type="radio" name="locgia" value={price.value} id={price.id} />
+                          <label className="form-check-label" htmlFor={price.id}>
+                            {price.label}
+                          </label>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Lọc theo thương hiệu */}
+                <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                  <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-24">Lọc theo thương hiệu</h6>
+                  <ul className="max-h-540 overflow-y-auto scroll-sm">
+                    {[
+                      { id: "thuonghieu1", value: "trung-tam-ban-hang-sieu-thi-vina", label: "Trung Tâm Bán Hàng Siêu Thị Vina" },
+                      { id: "thuonghieu2", value: "cchoi", label: "C'CHOI" },
+                      { id: "thuonghieu3", value: "acaci-labs", label: "ACACI LABS" },
+                    ].map((brand) => (
+                      <li className="mb-16" key={brand.id}>
+                        <div className="form-check common-check common-radio">
+                          <input className="form-check-input" type="radio" name="thuonghieu" id={brand.id} value={brand.value} />
+                          <label className="form-check-label" htmlFor={brand.id}>
+                            {brand.label}
+                          </label>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Nút lọc sản phẩm */}
+                <div className="shop-sidebar__box rounded-8 flex-align justify-content-between mb-32">
+                  <button
+                    title="Lọc sản phẩm trong bộ lọc của bạn"
+                    type="submit"
+                    className="btn border-main-600 text-main-600 hover-bg-main-600 hover-border-main-600 hover-text-white rounded-8 px-32 py-12 w-100"
+                  >
+                    Lọc sản phẩm
+                  </button>
+                </div>
+
+                {/* Quảng cáo */}
+                <div className="shop-sidebar__box rounded-8">
+                  <Link href="https://shopee.tw">
+                    <Image
+                      className="rounded-8 w-100"
+                      src="/assets/images/bg/shopee-09.jfif"
+                      alt="Advertisement"
+                      width={300}
+                      height={400}
+                    />
+                  </Link>
+                </div>
+              </form>
+            </div>
+            {/* Sidebar End */}
+
+            {/* Content Start */}
+            <div className="col-lg-9">
+              {/* Top Start */}
+              <div className="flex-between gap-16 flex-wrap mb-40 ">
+                <div className="position-relative flex-align gap-16 flex-wrap">
+                  <button
+                    type="button"
+                    className="w-44 h-44 d-lg-none d-flex flex-center border border-gray-100 rounded-6 text-2xl sidebar-btn"
+                    aria-label="Open filters"
+                  >
+                    <i className="ph-bold ph-funnel"></i>
+                  </button>
+                </div>
+              </div>
+              {/* Top End */}
+
+              <div className="row g-12">
+                {loading ? (
+                  <div className="py-24 text-center text-gray-500">Đang tải sản phẩm…</div>
+                ) : (
+                  sorted.map((p) => {
+                    // Lấy dữ liệu từ API response thực tế
+                    const bt = p.bienthes?.[0];
+                    const currentPrice = bt ? parseFloat(bt.gia || "0") : 0;
+                    const discountedPrice = bt ? parseFloat(bt.giagiam || "0") : 0;
+                    const hasDiscount = discountedPrice > 0 && discountedPrice < currentPrice;
+                    const discountPercent = currentPrice > 0 && discountedPrice > 0
+                      ? Math.round(((currentPrice - discountedPrice) / currentPrice) * 100)
+                      : 0;
+
+                    // Giá bán thực tế: nếu có giá giảm thì dùng giá giảm, không thì dùng giá gốc
+                    const finalPrice = hasDiscount ? discountedPrice : currentPrice;
+
+                    // Rating trung bình
+                    const avgRating = p.danhgias && p.danhgias.length > 0
+                      ? Math.round((p.danhgias.reduce((s, r) => s + (r.diem || 0), 0) / p.danhgias.length) * 10) / 10
+                      : 0;
+
+                    // Số lượng rating
+                    const ratingCount = p.danhgias?.length || 0;
+
+                    return (
+                      <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6" key={p.id}>
+                        <div className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                          <Link href={toHref(p)} className="flex-center rounded-8 bg-gray-50 position-relative">
+                            <Image
+                              src={firstImage(p)}
+                              alt={p.ten}
+                              width={280}
+                              height={280}
+                              className="w-100 rounded-top-2"
+                              style={{ objectFit: "cover" }}
+                            />
+                          </Link>
+                          <div className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                            <div>
+                              <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                <Link href={toHref(p)} className="link text-line-2" tabIndex={0}>
+                                  {p.ten}
+                                </Link>
+                              </h6>
+                              <div className="flex-align justify-content-between mt-10">
+                                <div className="flex-align gap-6">
+                                  <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                  <span className="text-xs fw-medium text-gray-500">
+                                    {avgRating > 0 ? avgRating.toFixed(1) : "0"}{" "}
+                                    <i className="ph-fill ph-star text-warning-600"></i>
+                                  </span>
+                                </div>
+                                <div className="flex-align gap-4">
+                                  <span className="text-xs fw-medium text-gray-500">{ratingCount}</span>
+                                  <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div className="product-card__price mt-5">
+                              {hasDiscount && (
+                                <div className="flex-align gap-4 text-main-two-600">
+                                  <i className="ph-fill ph-seal-percent text-sm"></i> -{discountPercent}%{" "}
+                                  <span className="text-gray-400 text-sm fw-semibold text-decoration-line-through">
+                                    {currentPrice.toLocaleString("vi-VN")} đ
+                                  </span>
+                                </div>
+                              )}
+                              <span className="text-heading text-lg fw-semibold">
+                                {finalPrice > 0
+                                  ? `${Math.round(finalPrice).toLocaleString("vi-VN")} đ`
+                                  : "Liên hệ"}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })
+                )}
+              </div>
+
+              {/* Pagination Start */}
+              <ul className="pagination flex-center flex-wrap gap-16 mt-40">
+                <li className="page-item d-none">
+                  <Link
+                    className="page-link h-64 w-64 flex-center text-xxl rounded-8 fw-medium text-neutral-600 border border-gray-100"
+                    href="#"
+                    aria-label="Previous page"
+                  >
+                    <i className="ph-bold ph-arrow-left"></i>
+                  </Link>
+                </li>
+                <li className="page-item active">
+                  <Link
+                    className="page-link h-64 w-64 flex-center text-md rounded-8 fw-medium text-white border-red-600 bg-red-600"
+                    href="san-pham?page=1"
+                  >
+                    1
+                  </Link>
+                </li>
+                <li className="page-item">
+                  <Link
+                    className="page-link h-64 w-64 flex-center text-md rounded-8 fw-medium text-neutral-600 border border-gray-100 hover:bg-gray-100"
+                    href="san-pham?page=2"
+                  >
+                    2
+                  </Link>
+                </li>
+                <li className="page-item">
+                  <Link
+                    className="page-link h-64 w-64 flex-center text-xxl rounded-8 fw-medium text-neutral-600 border border-gray-100"
+                    href="san-pham?page=2"
+                    aria-label="Next page"
+                  >
+                    <i className="ph-bold ph-arrow-right"></i>
+                  </Link>
+                </li>
+              </ul>
+              {/* Pagination End */}
+            </div>
+            {/* Content End */}
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits strip */}
+      <BenefitsStrip />
+    </>
+  );
+}

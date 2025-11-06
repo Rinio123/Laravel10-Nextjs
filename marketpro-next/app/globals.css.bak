@@ -1,0 +1,197 @@
+/* @import "tailwindcss";  Disabled to prevent conflicts with template CSS */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "swiper/css/autoplay";
+@import "swiper/css/effect-fade";
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* @theme inline {  Disabled to prevent CSS warnings and conflicts
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+} */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* PartnerBrands Component Styles */
+.top-brand {
+  padding: 100px 0;
+}
+
+.top-brand .section-heading__title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 0;
+  position: relative;
+  display: inline-block;
+}
+
+.top-brand .section-heading__title svg {
+  width: 100%;
+  height: auto;
+}
+
+.top-brand .btn-outline-primary {
+  border: 1px solid #FF7A1B;
+  color: #FF7A1B;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+
+.top-brand__item:hover {
+  border-color: #FF7A1B;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.top-brand__item img {
+  max-width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.top-brand__item:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* Responsive styles */
+@media (max-width: 1200px) {
+  .top-brand .slick-slide {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-brand {
+    padding: 60px 0;
+  }
+  
+  .top-brand .section-heading__title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .top-brand {
+    padding: 40px 0;
+  }
+  
+  .top-brand .section-heading__title {
+    font-size: 20px;
+  }
+}
+
+/* body overrides removed to avoid conflicting with template CSS */
+/* Hide preloader and overlays so they don't block the UI */
+.preloader,
+.overlay,
+.side-overlay {
+  display: none !important;
+}
+
+  /* Custom 5-column grid at xxl (>=1400px) for Top Brands section */
+  @media (min-width: 1400px) {
+    .col-xxl-5th {
+      flex: 0 0 20%;
+      max-width: 20%;
+    }
+  }
+
+  /* Custom 5-column grid at xl (>=1200px) for Top Brands section */
+@media (min-width: 1200px) {
+  .col-xl-5th {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+  .top-brands-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px; /* similar to g-12 */
+    margin-left: 0 !important;  /* neutralize Bootstrap row gutters */
+    margin-right: 0 !important;
+  }
+  .top-brands-grid > [class^="col-"] {
+    max-width: 100%;
+    flex: 0 0 auto;
+    width: auto;
+  }
+}
+
+/* ====================================================================
+   Quick overrides to align header/dropdown behaviors with template
+   ==================================================================== */
+/* Remove bullets for nav lists */
+.nav-menu,
+.nav-submenu,
+.common-dropdown,
+.header-top__right,
+.nav-menu__item,
+.nav-submenu__item {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* Hide dropdowns by default; show on hover of parent */
+.on-hover-dropdown {
+  display: none;
+}
+.on-hover-item:hover > .on-hover-dropdown,
+.has-submenu:hover > .on-hover-dropdown {
+  display: block;
+}
+
+/* Ensure dropdown floats above and does not push layout */
+.common-dropdown.nav-submenu {
+  position: absolute;
+  z-index: 1000;
+}
+
+/* Basic reset to avoid unexpected anchor underlines in menus */
+.nav-menu a,
+.nav-submenu a,
+.common-dropdown a {
+  text-decoration: none;
+}
+
+/* Search Box đang bị ẩn bằng css và main.js */
+.search-box { display: none !important; }
+
+/* ====================================================================
+   wishlist icon in ProductCardV2
+   ==================================================================== */
+.product-card [data-wish]{
+  position: absolute !important;
+  inset: 8px 8px auto auto !important; /* top-right */
+  transform: none !important;
+  z-index: 60 !important;
+}
+
+/* Nếu còn tim render BÊN TRONG thumbnail thì ẩn nó đi */
+.product-card__thumb .wishlist,
+.product-card__thumb .favorite,
+.product-card__thumb [data-wish]{
+  display: none !important;
+}
+.product-card__thumb .wishlist,
+.product-card__thumb .favorite { display: none !important; }

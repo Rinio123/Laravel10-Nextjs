@@ -1,0 +1,1072 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+
+export default function ShopPage() {
+return (
+<>
+    {/* Top Red Bar - Full Version */}
+    <div className="py-10 header-top bg-main-600 d-none d-lg-block">
+        <div className="container container-lg">
+            <div className="flex-wrap gap-8 flex-between">
+                <ul className="flex-wrap gap-16 header-top__right flex-align">
+                    <li className="flex-align">
+                        <Link className="text-sm text-center text-white-6 hover-text-white" href="/vendor">
+                        <i className="ph-bold ph-storefront text-white-6"></i> Truy cập bán hàng
+                        </Link>
+                    </li>
+                    <li className="flex-align">
+                        <Link className="text-sm text-white-6 hover-text-white" href="/partner">
+                        <i className="ph-bold ph-handshake text-white-6"></i> Đăng ký đối tác
+                        </Link>
+                    </li>
+                    <li className="flex-align">
+                        <Link className="text-sm text-white-6 hover-text-white pe-1" href="/about">
+                        <i className="ph-bold ph-info text-white-6"></i> Giới thiệu về Siêu Thị Vina
+                        </Link>
+                    </li>
+                    <li className="flex-align">
+                        <Link className="text-sm text-white-6 hover-text-white" href="/contact">
+                        <i className="ph-bold ph-chat-dots text-white-6"></i> Liên hệ hỗ trợ
+                        </Link>
+                    </li>
+                </ul>
+                <ul className="flex-wrap gap-16 header-top__right flex-align">
+                    <li className="flex-shrink-0 d-block on-hover-item text-white-6">
+                        <button
+                            className="gap-4 text-sm category__button flex-align text-white-6 rounded-top js-open-menu"
+                            type="button" aria-expanded="false">
+                            <span className="text-sm icon d-md-flex d-none">
+                                <i className="ph ph-squares-four"></i>
+                            </span>
+                            <span className="d-sm-flex d-none">Danh mục</span>
+                        </button>
+                        <div className="category-menu">
+                            <ul className="category-menu__list"></ul>
+                        </div>
+                    </li>
+                    <li className="flex-align">
+                        <Link className="text-sm text-white-6 hover-text-white" href="/orders">
+                        <i className="ph-bold ph-notepad"></i> Tra cứu đơn hàng
+                        </Link>
+                    </li>
+                    <li className="flex-align">
+                        <Link className="text-sm text-white-6 hover-text-white" href="/cart">
+                        <i className="ph-bold ph-shopping-cart"></i> Giỏ hàng
+                        <span className="badge bg-success-600 rounded-circle ms-6">1</span>
+                        </Link>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    {/* Simple Header */}
+    <header className="header border-bottom border-neutral-40 pt-14 pb-14">
+        <div className="container">
+            <nav className="gap-8 header-inner flex-between">
+                <div className="logo">
+                    <Link className="link" aria-label="Home" href="/">
+                    <img alt="Logo" width="100" height="20" src="/assets/images/logo/logo_nguyenban.png" />
+                    </Link>
+                </div>
+                <div className="header-menu w-50 d-lg-block d-none">
+                    <div className="relative mx-20">
+                        <div className="position-relative w-100">
+                            <form className="position-relative w-100" action="/search" method="get">
+                                <input
+                                    className="py-10 text-sm shadow-none form-control fw-normal placeholder-italic bg-neutral-30 placeholder-fw-normal placeholder-light ps-30 pe-60"
+                                    placeholder="Thuốc giảm cân dành cho người béo..." aria-label="Tìm kiếm sản phẩm"
+                                    type="text" name="query" />
+                                <button type="submit"
+                                    className="text-xl position-absolute top-50 translate-middle-y text-main-600 end-0 me-36 line-height-1"
+                                    aria-label="Tìm">
+                                    <i className="ph-bold ph-magnifying-glass"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div className="d-lg-block d-none position-relative" style={{ marginLeft: 0 }}>
+                    <Link className="gap-6 d-flex justify-content-center flex-align rounded-pill fw-medium"
+                        href="/account" style={{ background: "rgb(252, 233, 232)" , color: "rgb(229, 57, 53)" ,
+                        transition: "background 0.2s, color 0.2s" , fontSize: "0.98rem" , padding: "7px 18px" ,
+                        minWidth: 0 }}>
+                    <i className="ph-bold ph-user" style={{ fontSize: "0.85rem" }}></i>
+                    <span style={{ fontSize: "0.98rem" , marginLeft: "6px" }}>Đăng nhập</span>
+                    </Link>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div className="breadcrumb mb-0 pt-40 bg-main-two-60">
+        <div className="container container-lg">
+            <div className="breadcrumb-wrapper flex-between flex-wrap gap-16">
+                <h6 className="mb-0">Danh sách sản phẩm</h6>
+            </div>
+        </div>
+    </div>
+
+    <section className="shop py-40 pb-0 fix-scale-100">
+        <div className="container container-lg">
+            <div className="row">
+                <div className="col-lg-3">
+                    <form className="shop-sidebar" action="san-pham" method="get">
+                        <button type="button" title="Đóng bộ lọc"
+                            className="shop-sidebar__close d-lg-none d-flex w-32 h-32 flex-center border border-gray-100 rounded-circle hover-bg-main-600 position-absolute inset-inline-end-0 me-10 mt-8 hover-text-white hover-border-main-600">
+                            <i className="ph ph-x"></i>
+                        </button>
+
+                        <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                            <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-16">
+                                Danh mục sản phẩm
+                            </h6>
+                            <ul className="max-h-540 overflow-y-auto scroll-sm">
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-1"
+                                            value="suc-khoe" />
+                                        <label className="form-check-label" htmlFor="danhmuc-1">Sức khỏe (5)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-2"
+                                            value="thuc-pham-chuc-nang" />
+                                        <label className="form-check-label" htmlFor="danhmuc-2">Thực phẩm chức năng
+                                            (3)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-3"
+                                            value="cham-soc-ca-nhan" />
+                                        <label className="form-check-label" htmlFor="danhmuc-3">Chăm sóc cá nhân
+                                            (1)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-4"
+                                            value="lam-dep" />
+                                        <label className="form-check-label" htmlFor="danhmuc-4">Làm đẹp (3)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-5"
+                                            value="dien-may" />
+                                        <label className="form-check-label" htmlFor="danhmuc-5">Điện máy (0)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-6"
+                                            value="thiet-bi-y-te" />
+                                        <label className="form-check-label" htmlFor="danhmuc-6">Thiết bị y tế
+                                            (5)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-7"
+                                            value="bach-hoa" />
+                                        <label className="form-check-label" htmlFor="danhmuc-7">Bách hóa (7)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-8"
+                                            value="noi-that-trang-tri" />
+                                        <label className="form-check-label" htmlFor="danhmuc-8">Nội thất - Trang trí
+                                            (0)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-9"
+                                            value="me-va-be" />
+                                        <label className="form-check-label" htmlFor="danhmuc-9">Mẹ &amp; bé (0)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-10"
+                                            value="thoi-trang" />
+                                        <label className="form-check-label" htmlFor="danhmuc-10">Thời trang (0)</label>
+                                    </div>
+                                </li>
+                                <li className="mb-20">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="danhmuc" id="danhmuc-11"
+                                            value="thuc-pham-do-an" />
+                                        <label className="form-check-label" htmlFor="danhmuc-11">Thực phẩm - đồ ăn
+                                            (2)</label>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                            <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-24">
+                                Lọc theo giá tiền
+                            </h6>
+                            <ul className="max-h-540 overflow-y-auto scroll-sm">
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="low100"
+                                            id="low100" />
+                                        <label className="form-check-label" htmlFor="low100">Dưới 100.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="to200"
+                                            id="100-200" />
+                                        <label className="form-check-label" htmlFor="100-200">100.000đ -
+                                            200.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="to300"
+                                            id="200-300" />
+                                        <label className="form-check-label" htmlFor="200-300">200.000đ -
+                                            300.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="to500"
+                                            id="300-500" />
+                                        <label className="form-check-label" htmlFor="300-500">300.000đ -
+                                            500.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="to700"
+                                            id="500-700" />
+                                        <label className="form-check-label" htmlFor="500-700">500.000đ -
+                                            700.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="to1000"
+                                            id="700-1000" />
+                                        <label className="form-check-label" htmlFor="700-1000">700.000đ -
+                                            1.000.000đ</label>
+                                    </div>
+                                </li>
+                                <li className="mb-24">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="locgia" value="high1000"
+                                            id="high1000" />
+                                        <label className="form-check-label" htmlFor="high1000">Trên 1.000.000đ</label>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="shop-sidebar__box border border-gray-100 rounded-8 p-26 pb-0 mb-32">
+                            <h6 className="text-xl border-bottom border-gray-100 pb-16 mb-24">
+                                Lọc theo thương hiệu
+                            </h6>
+                            <ul className="max-h-540 overflow-y-auto scroll-sm">
+                                <li className="mb-16">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="thuonghieu"
+                                            id="thuonghieu1" value="trung-tam-ban-hang-sieu-thi-vina" />
+                                        <label className="form-check-label" htmlFor="thuonghieu1">Trung Tâm Bán Hàng
+                                            Siêu Thị Vina</label>
+                                    </div>
+                                </li>
+                                <li className="mb-16">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="thuonghieu"
+                                            id="thuonghieu2" value="cchoi" />
+                                        <label className="form-check-label" htmlFor="thuonghieu2">C&apos;CHOI</label>
+                                    </div>
+                                </li>
+                                <li className="mb-16">
+                                    <div className="form-check common-check common-radio">
+                                        <input className="form-check-input" type="radio" name="thuonghieu"
+                                            id="thuonghieu3" value="acaci-labs" />
+                                        <label className="form-check-label" htmlFor="thuonghieu3">ACACI LABS</label>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="shop-sidebar__box rounded-8 flex-align justify-content-between mb-32">
+                            <button title="Lọc sản phẩm" type="submit"
+                                className="btn border-main-600 text-main-600 hover-bg-main-600 hover-border-main-600 hover-text-white rounded-8 px-32 py-12 w-100">
+                                Lọc sản phẩm
+                            </button>
+                        </div>
+
+                        <div className="shop-sidebar__box rounded-8">
+                            <a href="https://shopee.tw">
+                                <img className="rounded-8 w-100" src="/assets/images/bg/shoppe.jpg"
+                                    alt="Shopee Banner" />
+                            </a>
+                        </div>
+                    </form>
+                </div>
+                <div className="col-lg-9">
+                    <div className="flex-between gap-16 flex-wrap mb-40">
+                        <div className="position-relative flex-align gap-16 flex-wrap">
+                            <button type="button" title="Mở bộ lọc"
+                                className="w-44 h-44 d-lg-none d-flex flex-center border border-gray-100 rounded-6 text-2xl sidebar-btn">
+                                <i className="ph-bold ph-funnel"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div className="row g-12">
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/tam-lot-abena-pad-45x45"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/tam-lot-abena-pad-45x45-1.webp"
+                                    alt="Tấm lót Abena Pad (45x45)" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/tam-lot-abena-pad-45x45" className="link text-line-2"
+                                                tabIndex={0}>
+                                            Tấm lót Abena Pad (45x45)
+                                            </Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.8 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">74</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">290.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/keo-qua-sam-khong-duong"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g-1.webp"
+                                    alt="Kẹo Quả Sâm không đường 200g" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/keo-qua-sam-khong-duong" className="link text-line-2"
+                                                tabIndex={0}>
+                                            Kẹo Quả Sâm không đường 200g
+                                            </Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.8 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">187</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -25%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">249.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">186.750 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Product 3-20: Thêm 18 sản phẩm nữa */}
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/may-xong-khi-dung"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/may-xong-khi-dung-cam-tay-kachi-ys35-giai-phap-ho-hap-linh-hoat-moi-luc-moi-noi-1.webp"
+                                    alt="Máy Xông Khí Dung Cầm Tay" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/may-xong-khi-dung" className="link text-line-2"
+                                                tabIndex={0}>Máy Xông Khí Dung Cầm Tay Kachi YS35</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.7 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">12</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">799.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/tam-lot-giuong"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/tam-lot-giuong-abena-pad-giat-duoc-85x90cm-1.webp"
+                                    alt="Tấm lót giường Abena Pad" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/tam-lot-giuong" className="link text-line-2"
+                                                tabIndex={0}>Tấm lót giường Abena Pad 85x90cm</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.9 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">193</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">490.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/gang-lau-abena"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/gang-lau-abena-wash-gloves-50-mienggoi-1.webp"
+                                    alt="Găng lau Abena Wash Gloves" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/gang-lau-abena" className="link text-line-2"
+                                                tabIndex={0}>Găng lau Abena Wash Gloves (50 miếng/gói)</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.6 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">67</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">160.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/nuoc-rua-chen"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/nuoc-rua-chen-sa-chanh-come-on-lam-sach-bat-dia-an-toan-da-tay-1-lit-1.webp"
+                                    alt="Nước rửa chén sả chanh COME ON" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/nuoc-rua-chen" className="link text-line-2"
+                                                tabIndex={0}>Nước rửa chén sả chanh COME ON 1 lít</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.5 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">76</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">69.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/bot-matcha"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/bot-matcha-gao-rang-nhat-ban-onelife-goi-100g-1.webp"
+                                    alt="Bột Matcha Gạo Rang ONELIFE" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/bot-matcha" className="link text-line-2" tabIndex={0}>
+                                            Bột Matcha Gạo Rang Nhật Bản ONELIFE 100g</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.8 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">17</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -8%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">240.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">220.800 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/hat-dieu-rang"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp"
+                                    alt="Hạt điều rang muối Happy Nuts" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/hat-dieu-rang" className="link text-line-2"
+                                                tabIndex={0}>Hạt điều rang muối loại 1 Happy Nuts 500g</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.9 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">782</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -10%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">282.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">253.800 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/banh-trung-thu"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp"
+                                    alt="Bánh Trung Thu Thu An Nhiên" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/banh-trung-thu" className="link text-line-2"
+                                                tabIndex={0}>Bánh Trung Thu 2025 Thu An Nhiên (hộp 2 bánh)</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.7 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">472</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -70%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">369.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">110.700 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/nuoc-rua-bat-bio"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/nuoc-rua-bat-bio-formula-bo-va-lo-hoi-tui-500ml-1.webp"
+                                    alt="Nước rửa bát Bio Formula" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/nuoc-rua-bat-bio" className="link text-line-2"
+                                                tabIndex={0}>Nước rửa bát Bio Formula Bơ và Lô Hội 500ml</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.6 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">142</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">90.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/duong-mi-cchoi"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-1.webp"
+                                    alt="Dưỡng mi tế bào gốc C'Choi" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/duong-mi-cchoi" className="link text-line-2"
+                                                tabIndex={0}>Dưỡng mi tế bào gốc C'Choi Bio Placenta</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.7 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">84</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -30%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">330.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">230.999 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/vien-uong-bishin"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/vien-uong-bishin-tripeptide-collagen-nhat-ban-60v-1.webp"
+                                    alt="Viên uống Bishin Tripeptide Collagen" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/vien-uong-bishin" className="link text-line-2"
+                                                tabIndex={0}>Viên uống Bishin Tripeptide Collagen Nhật Bản 60v</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.8 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">134</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">500.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/collagen-acai"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v-1.webp"
+                                    alt="Collagen Acai Labs Marine" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/collagen-acai" className="link text-line-2"
+                                                tabIndex={0}>Collagen thủy phân Acai Labs Marine Beauty 90v</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.9 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">10</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">795.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/midu-menaq7"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg-1.webp"
+                                    alt="Midu MenaQ7 180mcg" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/midu-menaq7" className="link text-line-2"
+                                                tabIndex={0}>Thực phẩm bảo vệ sức khỏe Midu MenaQ7 180mcg</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.6 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">30</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -10%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">260.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">234.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/sam-ngoc-linh"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/sam-ngoc-linh-truong-sinh-do-thung-24lon-1.webp"
+                                    alt="Sâm Ngọc Linh trường sinh đỏ" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/sam-ngoc-linh" className="link text-line-2"
+                                                tabIndex={0}>Sâm Ngọc Linh trường sinh đỏ (Thùng 24lon)</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.8 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">23</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">466.560 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/mat-ong-tay-bac"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/mat-ong-tay-bac-dong-trung-ha-thao-x3-hu-240g-1.webp"
+                                    alt="Mật ong Tây Bắc đông trùng hạ thảo X3" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/mat-ong-tay-bac" className="link text-line-2"
+                                                tabIndex={0}>Mật ong Tây Bắc đông trùng hạ thảo X3 240g</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.7 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">45</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -20%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">385.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">308.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/sua-papamilk"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/sua-non-to-yen-papamilk-height-gain-giup-tang-can-tang-chieu-cao-cho-tre-tu-1-19-tuoi-lon-830g-1.webp"
+                                    alt="Sữa non tổ yến Papamilk" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/sua-papamilk" className="link text-line-2"
+                                                tabIndex={0}>Sữa non tổ yến Papamilk Height Gain 830G</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.9 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">8</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -20%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">512.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">409.600 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/tinh-dau-tram"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml-1.webp"
+                                    alt="Tinh dầu tràm tự nhiên ECO" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/tinh-dau-tram" className="link text-line-2"
+                                                tabIndex={0}>Tinh dầu tràm tự nhiên ECO hỗ trợ giảm ho 30ml</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.5 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">56</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <div className="flex-align gap-4 text-main-two-600">
+                                            <i className="ph-fill ph-seal-percent text-sm"></i> -85%
+                                            <span
+                                                className="text-gray-400 text-sm fw-semibold text-decoration-line-through">260.000
+                                                đ</span>
+                                        </div>
+                                        <span className="text-heading text-lg fw-semibold">39.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="col-xxl-3 col-xl-3 col-lg-4 col-xs-6">
+                            <div
+                                className="product-card h-100 border border-gray-100 hover-border-main-600 rounded-6 position-relative transition-2">
+                                <Link href="/san-pham/hu-hit-thao-duoc"
+                                    className="flex-center rounded-8 bg-gray-50 position-relative">
+                                <img src="/assets/images/thumbs/hu-hit-thao-duoc-nhi-thien-duong-hu-5g-1.webp"
+                                    alt="Hũ Hít Thảo Dược Nhị Thiên Đường" className="w-100 rounded-top-2" />
+                                </Link>
+                                <div
+                                    className="product-card__content w-100 h-100 align-items-stretch flex-column justify-content-between d-flex mt-10 px-10 pb-8">
+                                    <div>
+                                        <h6 className="title text-lg fw-semibold mt-2 mb-2">
+                                            <Link href="/san-pham/hu-hit-thao-duoc" className="link text-line-2"
+                                                tabIndex={0}>Hũ Hít Thảo Dược Nhị Thiên Đường - Hũ 5g</Link>
+                                        </h6>
+                                        <div className="flex-align justify-content-between mt-10">
+                                            <div className="flex-align gap-6">
+                                                <span className="text-xs fw-medium text-gray-500">Đánh giá</span>
+                                                <span className="text-xs fw-medium text-gray-500">4.6 <i
+                                                        className="ph-fill ph-star text-warning-600"></i></span>
+                                            </div>
+                                            <div className="flex-align gap-4">
+                                                <span className="text-xs fw-medium text-gray-500">6</span>
+                                                <span className="text-xs fw-medium text-gray-500">Đã bán</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="product-card__price mt-5">
+                                        <span className="text-heading text-lg fw-semibold">42.000 đ</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <ul className="pagination flex-center flex-wrap gap-16">
+                        <li className="page-item d-none">
+                            <Link
+                                className="page-link h-64 w-64 flex-center text-xxl rounded-8 fw-medium text-neutral-600 border border-gray-100"
+                                href="/san-pham?page=1">
+                            <i className="ph-bold ph-arrow-left"></i>
+                            </Link>
+                        </li>
+                        <li className="page-item active">
+                            <Link
+                                className="page-link h-64 w-64 flex-center text-md rounded-8 fw-medium text-white border-red-600 bg-red-600"
+                                href="/san-pham?page=1">
+                            1
+                            </Link>
+                        </li>
+                        <li className="page-item">
+                            <Link
+                                className="page-link h-64 w-64 flex-center text-md rounded-8 fw-medium text-neutral-600 border border-gray-100 hover:bg-gray-100"
+                                href="/san-pham?page=2">
+                            2
+                            </Link>
+                        </li>
+                        <li className="page-item">
+                            <Link
+                                className="page-link h-64 w-64 flex-center text-xxl rounded-8 fw-medium text-neutral-600 border border-gray-100"
+                                href="/san-pham?page=2">
+                            <i className="ph-bold ph-arrow-right"></i>
+                            </Link>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</>
+);
+}

@@ -1,0 +1,358 @@
+{
+  "yeuthichs": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "product_id": 15,
+      "id": 3
+    },
+    {
+      "product_id": 8,
+      "id": 4
+    },
+    {
+      "product_id": 15,
+      "id": 5
+    },
+    {
+      "product_id": 7,
+      "id": 6
+    },
+    {
+      "product_id": 7,
+      "id": 7
+    },
+    {
+      "product_id": 3,
+      "id": 8
+    },
+    {
+      "product_id": 7,
+      "id": 9
+    },
+    {
+      "product_id": 3,
+      "id": 10
+    },
+    {
+      "product_id": 7,
+      "id": 11
+    },
+    {
+      "product_id": 3,
+      "id": 12
+    },
+    {
+      "product_id": 5,
+      "id": 13
+    },
+    {
+      "product_id": 5,
+      "id": 14
+    },
+    {
+      "product_id": 5,
+      "id": 15
+    },
+    {
+      "product_id": 7,
+      "id": 16
+    },
+    {
+      "product_id": 7,
+      "id": 17
+    },
+    {
+      "product_id": 15,
+      "id": 18
+    },
+    {
+      "product_id": 7,
+      "id": 19
+    }
+  ],
+  "yeuthichs_user": [],
+  "giohangs": [],
+  "donhangs": [],
+  "profiles": [
+    {
+      "id": 1760467322971,
+      "user_id": "1760467322969",
+      "name": "leehuy1",
+      "gender": "male",
+      "birthday": "2004-06-30",
+      "email": "leehuy1@gmail.com",
+      "nationality": "VN",
+      "phone": "0983914063"
+    }
+  ],
+  "users": [
+    {
+      "id": 1760033825024,
+      "name": "Ngô Gia Khải",
+      "email": "ngokhai244@gmail.com",
+      "phone": "0765364451",
+      "password": "123456"
+    },
+    {
+      "id": 1760040329470,
+      "name": "Ngô Gia Khải",
+      "email": "caochotvot@gmail.com",
+      "phone": "0765364451",
+      "password": "000000"
+    },
+    {
+      "id": 1760452892044,
+      "name": "leehuy",
+      "email": "leehuy@gmail.com",
+      "password": "leehuy"
+    },
+    {
+      "id": 1760467322969,
+      "name": "leehuy1",
+      "email": "leehuy1@gmail.com",
+      "phone": "0983914063",
+      "password": "leehuy1"
+    }
+  ],
+  "bannerquangcaos": [
+    {
+      "id": 1,
+      "hinhanh": "/assets/images/bg/shopee-06.jpg",
+      "duongdan": "/cart",
+      "tieude": "Banner 1",
+      "vitri": "HomeBannerSlider"
+    },
+    {
+      "id": 6,
+      "hinhanh": "/assets/images/bg/shopee-3.jpg",
+      "duongdan": "/cart",
+      "tieude": "Banner 1",
+      "vitri": "HomeBannerSlider"
+    },
+    {
+      "id": 7,
+      "hinhanh": "/assets/images/bg/shopee-06.jpg",
+      "duongdan": "/cart",
+      "tieude": "Banner 1",
+      "vitri": "HomeBannerSlider"
+    },
+    {
+      "id": 2,
+      "hinhanh": "/assets/images/bg/shopee-07.jpg",
+      "duongdan": "/checkout",
+      "tieude": "Banner 2",
+      "vitri": "ProdudctBanner-2"
+    },
+    {
+      "id": 3,
+      "hinhanh": "/assets/images/bg/shopee-2.jpg",
+      "duongdan": "/product-details-two",
+      "tieude": "Banner 3",
+      "vitri": "ProdudctBanner-3"
+    },
+    {
+      "id": 4,
+      "hinhanh": "/assets/images/bg/shopee-04.webp",
+      "duongdan": "#",
+      "tieude": "Banner 4",
+      "vitri": "ProdudctBanner-4"
+    },
+    {
+      "id": 5,
+      "hinhanh": "/assets/images/bg/shopee-1.jpg",
+      "duongdan": "#",
+      "tieude": "Banner 5",
+      "vitri": "ProdudctBanner-5"
+    }
+  ],
+  "danhmucs_selection": [
+    {
+      "id": 1,
+      "ten": "Máy massage",
+      "slug": "may-massage",
+      "hinh": "/assets/images/thumbs/cyber-monday-img1.png"
+    },
+    {
+      "id": 2,
+      "ten": "Điện gia dụng",
+      "slug": "dien-gia-dung",
+      "hinh": "/assets/images/thumbs/cyber-monday-img1.png"
+    },
+    {
+      "id": 3,
+      "ten": "Mẹ & Bé",
+      "slug": "me-be",
+      "hinh": "/assets/images/thumbs/cyber-monday-img1.png"
+    }
+  ],
+  "api_sanphams_selection_hot_sales": {
+    "status": true,
+    "data": [
+      {
+        "id": 101,
+        "ten": "Instax Mini 12",
+        "slug": "instax-mini-12",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "selling_price": 300000,
+        "original_price": 450000,
+        "discount_amount": 150000,
+        "discount_type": null,
+        "is_free": false,
+        "rating_average": 4.8,
+        "rating_count": 120
+      },
+      {
+        "id": 102,
+        "ten": "Tai nghe XYZ",
+        "slug": "tai-nghe-xyz",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "selling_price": 500000,
+        "original_price": 650000,
+        "discount_amount": 150000,
+        "discount_type": null,
+        "is_free": false,
+        "rating_average": 4.5,
+        "rating_count": 80
+      }
+    ]
+  },
+  "api_sanphams_selection_recommend": {
+    "status": true,
+    "data": [
+      {
+        "id": 201,
+        "ten": "Kem dưỡng ABC",
+        "slug": "kem-duong-abc",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "gia": {
+          "current": 199000,
+          "before_discount": 249000,
+          "discount_percent": 20
+        },
+        "rating": {
+          "average": 4.6,
+          "count": 37
+        }
+      },
+      {
+        "id": 202,
+        "ten": "Sữa tắm DEF",
+        "slug": "sua-tam-def",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "gia": {
+          "current": 99000,
+          "before_discount": 0,
+          "discount_percent": 0
+        },
+        "rating": {
+          "average": 4.3,
+          "count": 22
+        }
+      }
+    ]
+  },
+  "api_sanphams_selection_top_categories": {
+    "status": true,
+    "data": [
+      {
+        "id": 2,
+        "ten": "Chăm sóc cá nhân",
+        "slug": "cham-soc-ca-nhan",
+        "sanphams": [
+          {
+            "id": 1,
+            "ten": "Vitamin C 500mg",
+            "slug": "vitamin-c-500mg",
+            "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+            "luotxem": 120,
+            "bienthes": [
+              {
+                "gia": "34500",
+                "giagiam": "0"
+              }
+            ],
+            "danhgias": [
+              {
+                "diem": 4.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "api_sanphams_selection_best_products": {
+    "status": true,
+    "data": [
+      {
+        "id": 301,
+        "ten": "Máy sấy tóc GHI",
+        "slug": "may-say-toc-ghi",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "selling_price": 259000,
+        "original_price": 299000,
+        "discount_amount": 40000,
+        "discount_type": null,
+        "is_free": false,
+        "rating_average": 4.4,
+        "rating_count": 18
+      }
+    ]
+  },
+  "tukhoas": [
+    {
+      "id": 1,
+      "dulieu": "Chăm sóc cá nhân",
+      "soluot": 150,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 2,
+      "dulieu": "Làm đẹp",
+      "soluot": 201,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 05:30:14"
+    },
+    {
+      "id": 3,
+      "dulieu": "Tìm kiếm sản phẩm",
+      "soluot": 80,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 4,
+      "dulieu": "Thực phâm thức năng",
+      "soluot": 120,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 5,
+      "dulieu": "Điện máy",
+      "soluot": 90,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 6,
+      "dulieu": "Mẹ và bé",
+      "soluot": 60,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 7,
+      "dulieu": "Gia dụng nhà bếp",
+      "soluot": 40,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    }
+  ]
+}

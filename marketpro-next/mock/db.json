@@ -1,0 +1,1797 @@
+{
+  "yeuthichs": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "product_id": 15,
+      "id": 3
+    },
+    {
+      "product_id": 8,
+      "id": 4
+    },
+    {
+      "product_id": 15,
+      "id": 5
+    },
+    {
+      "product_id": 7,
+      "id": 6
+    },
+    {
+      "product_id": 7,
+      "id": 7
+    },
+    {
+      "product_id": 3,
+      "id": 8
+    },
+    {
+      "product_id": 7,
+      "id": 9
+    },
+    {
+      "product_id": 3,
+      "id": 10
+    },
+    {
+      "product_id": 7,
+      "id": 11
+    },
+    {
+      "product_id": 3,
+      "id": 12
+    },
+    {
+      "product_id": 5,
+      "id": 13
+    },
+    {
+      "product_id": 5,
+      "id": 14
+    },
+    {
+      "product_id": 5,
+      "id": 15
+    },
+    {
+      "product_id": 7,
+      "id": 16
+    },
+    {
+      "product_id": 7,
+      "id": 17
+    },
+    {
+      "product_id": 15,
+      "id": 18
+    },
+    {
+      "product_id": 7,
+      "id": 19
+    }
+  ],
+  "yeuthichs_user": [],
+  "giohangs": [],
+  "donhangs": [],
+  "profiles": [
+    {
+      "id": 1760467322971,
+      "user_id": "1760467322969",
+      "name": "leehuy1",
+      "gender": "male",
+      "birthday": "2004-06-30",
+      "email": "leehuy1@gmail.com",
+      "nationality": "VN",
+      "phone": "0983914063"
+    },
+    {
+      "id": 1760822524196,
+      "user_id": "1760822524194",
+      "name": "Ngô Gia Khải",
+      "gender": "male",
+      "birthday": "2025-10-30",
+      "email": "ngokhai748@gmail.com",
+      "nationality": "VN",
+      "phone": "0765364451"
+    }
+  ],
+  "users": [
+    {
+      "id": 1760033825024,
+      "name": "Ngô Gia Khải",
+      "email": "ngokhai244@gmail.com",
+      "phone": "0765364451",
+      "password": "123456"
+    },
+    {
+      "id": 1760040329470,
+      "name": "Ngô Gia Khải",
+      "email": "caochotvot@gmail.com",
+      "phone": "0765364451",
+      "password": "000000"
+    },
+    {
+      "id": 1760452892044,
+      "name": "leehuy",
+      "email": "leehuy@gmail.com",
+      "password": "leehuy"
+    },
+    {
+      "id": 1760467322969,
+      "name": "leehuy1",
+      "email": "leehuy1@gmail.com",
+      "phone": "0983914063",
+      "password": "leehuy1"
+    },
+    {
+      "id": 1760822524194,
+      "name": "Ngô Gia Khải",
+      "email": "ngokhai748@gmail.com",
+      "phone": "0765364451",
+      "password": "123456"
+    }
+  ],
+  "bannerquangcaos": [
+    {
+      "id": 1,
+      "hinhanh": "/assets/images/bg/banner-droppii-1.png",
+      "duongdan": "#",
+      "tieude": "Banner Slider 1",
+      "vitri": "HomeBannerSlider",
+      "trangthai": "hoat_dong",
+      "thutu": 1
+    },
+    {
+      "id": 6,
+      "hinhanh": "/assets/images/bg/banner-droppii-2.png",
+      "duongdan": "#",
+      "tieude": "Banner Slider 2",
+      "vitri": "HomeBannerSlider",
+      "trangthai": "hoat_dong",
+      "thutu": 2
+    },
+    {
+      "id": 7,
+      "hinhanh": "/assets/images/bg/banner-droppii-3.png",
+      "duongdan": "#",
+      "tieude": "Banner Slider 3",
+      "vitri": "HomeBannerSlider",
+      "trangthai": "hoat_dong",
+      "thutu": 3
+    },
+    {
+      "id": 2,
+      "hinhanh": "/assets/images/bg/shopee-1.jpg",
+      "duongdan": "/checkout",
+      "tieude": "Banner 2",
+      "vitri": "ProdudctBanner-2",
+      "trangthai": "hoat_dong",
+      "thutu": 1
+    },
+    {
+      "id": 3,
+      "hinhanh": "/assets/images/bg/shopee-2.jpg",
+      "duongdan": "/product-details-two",
+      "tieude": "Banner 3",
+      "vitri": "ProdudctBanner-3",
+      "trangthai": "hoat_dong",
+      "thutu": 2
+    },
+    {
+      "id": 4,
+      "hinhanh": "/assets/images/bg/shopee-3.jpg",
+      "duongdan": "#",
+      "tieude": "Banner 4",
+      "vitri": "ProdudctBanner-4",
+      "trangthai": "hoat_dong",
+      "thutu": 3
+    },
+    {
+      "id": 5,
+      "hinhanh": "/assets/images/bg/shopee-04.webp",
+      "duongdan": "#",
+      "tieude": "Banner 5",
+      "vitri": "ProdudctBanner-5",
+      "trangthai": "hoat_dong",
+      "thutu": 4
+    }
+  ],
+  "danhmucs_selection": [
+    {
+      "id": 1,
+      "ten": "Máy massage",
+      "slug": "may-massage",
+      "hinh": "/assets/images/categories/may-massage.svg"
+    },
+    {
+      "id": 2,
+      "ten": "Điện gia dụng",
+      "slug": "dien-gia-dung",
+      "hinh": "/assets/images/categories/dien-may.svg"
+    },
+    {
+      "id": 3,
+      "ten": "Mẹ & Bé",
+      "slug": "me-be",
+      "hinh": "/assets/images/categories/me-va-be.svg"
+    }
+  ],
+  "api_sanphams_selection_hot_sales": {
+    "status": true,
+    "data": [
+      {
+        "id": 111,
+        "ten": "Cà phê bào tử Linh Chi phá vách – Giúp tỉnh táo",
+        "slug": "ca-phe-bao-tu-linh-chi-pha-vach-giup-tinh-tao",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/ca-phe-bao-tu-linh-chi-pha-vach-giup-tinh-tao-1.webp",
+        "selling_price": 306000,
+        "original_price": 340000,
+        "shop_name": "CHẤT VIỆT GROUP",
+        "rating": null,
+        "sold": 10300,
+        "discount_percent": 10
+      },
+      {
+        "id": 112,
+        "ten": "Hạt điều rang muối loại 1 (còn vỏ lụa) Happy Nuts 500g",
+        "slug": "hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+        "selling_price": 253800,
+        "original_price": 282000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 782,
+        "discount_percent": 10
+      },
+      {
+        "id": 113,
+        "ten": "Bánh Trung Thu 2025 - Thu An Nhiên (bánh chay hộp 2 bánh 1 trà)",
+        "slug": "banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+        "selling_price": 110700,
+        "original_price": 369000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 472,
+        "discount_percent": 70
+      },
+      {
+        "id": 114,
+        "ten": "Kẹo Quả Sâm không đường Free Suger Ginseng Berry S candy 200g",
+        "slug": "keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g-1.webp",
+        "selling_price": 186750,
+        "original_price": 249000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 187,
+        "discount_percent": 25
+      },
+      {
+        "id": 115,
+        "ten": "Dưỡng mi tế bào gốc C’Choi - Bio Placenta Lash Serum",
+        "slug": "duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-1.webp",
+        "selling_price": 231000,
+        "original_price": 330000,
+        "shop_name": "C'CHOI",
+        "rating": null,
+        "sold": 84,
+        "discount_percent": 30
+      },
+      {
+        "id": 116,
+        "ten": "Yến tổ Nest100 (Hộp 50g + túi)",
+        "slug": "yen-to-nest100-hop-50g-tui",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/yen-to-nest100-hop-50g-tui-1.webp",
+        "selling_price": 3230000,
+        "original_price": 3400000,
+        "shop_name": "NEST100",
+        "rating": null,
+        "sold": 50,
+        "discount_percent": 5
+      },
+      {
+        "id": 117,
+        "ten": "Thực phẩm bảo vệ sức khỏe: Midu MenaQ7 180mcg",
+        "slug": "thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg-1.webp",
+        "selling_price": 234000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 30,
+        "discount_percent": 10
+      },
+      {
+        "id": 118,
+        "ten": "Keo ong xanh Tracybee Propolis Mint & Honey – Giảm đau rát họng",
+        "slug": "keo-ong-xanh-tracybee-propolis-mint-honey",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/keo-ong-xanh-tracybee-propolis-mint-honey-giam-dau-rat-hong-ho-viem-hong-vi-bac-ha-1.webp",
+        "selling_price": 243000,
+        "original_price": 270000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 10
+      },
+      {
+        "id": 119,
+        "ten": "Mật ong Tây Bắc đông trùng hạ thảo X3 (Hũ 240g)",
+        "slug": "mat-ong-tay-bac-dong-trung-ha-thao-x3-hu-240g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/mat-ong-tay-bac-dong-trung-ha-thao-x3-hu-240g-1.webp",
+        "selling_price": 308000,
+        "original_price": 385000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 20
+      },
+      {
+        "id": 120,
+        "ten": "Tinh dầu tràm tự nhiên ECO - Lọ 30ml",
+        "slug": "tinh-dau-tram-tu-nhien-eco-30ml",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml-1.webp",
+        "selling_price": 39000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 85
+      }
+    ]
+  },
+  "api_sanphams_selection_top_categories": {
+    "status": true,
+    "data": [
+      {
+        "id": 2,
+        "ten": "Chăm sóc cá nhân",
+        "slug": "cham-soc-ca-nhan",
+        "sanphams": [
+          {
+            "id": 1,
+            "ten": "Vitamin C 500mg",
+            "slug": "vitamin-c-500mg",
+            "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+            "luotxem": 120,
+            "bienthes": [
+              {
+                "gia": "34500",
+                "giagiam": "0"
+              }
+            ],
+            "danhgias": [
+              {
+                "diem": 4.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "api_sanphams_selection_best_products": {
+    "status": true,
+    "data": [
+      {
+        "id": 301,
+        "ten": "Máy sấy tóc GHI",
+        "slug": "may-say-toc-ghi",
+        "mediaurl": "/assets/images/thumbs/product-two-img1.png",
+        "selling_price": 259000,
+        "original_price": 299000,
+        "discount_amount": 40000,
+        "discount_type": null,
+        "is_free": false,
+        "rating_average": 4.4,
+        "rating_count": 18
+      }
+    ]
+  },
+  "danhmucs": [
+    {
+      "id": 1,
+      "ten": "Máy massage",
+      "slug": "may-massage"
+    },
+    {
+      "id": 2,
+      "ten": "Điện gia dụng",
+      "slug": "dien-gia-dung"
+    },
+    {
+      "id": 3,
+      "ten": "Mẹ & Bé",
+      "slug": "me-be"
+    },
+    {
+      "id": 4,
+      "ten": "Chăm sóc cá nhân",
+      "slug": "cham-soc-ca-nhan"
+    }
+  ],
+  "sanphams": {
+    "status": true,
+    "data": [
+      {
+        "id": 111,
+        "ten": "Cà phê bào tử Linh Chi phá vách – Giúp tỉnh táo",
+        "slug": "ca-phe-bao-tu-linh-chi-pha-vach-giup-tinh-tao",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/ca-phe-bao-tu-linh-chi-pha-vach-giup-tinh-tao-1.webp",
+        "selling_price": 306000,
+        "original_price": 340000,
+        "shop_name": "CHẤT VIỆT GROUP",
+        "rating": null,
+        "sold": 10300,
+        "discount_percent": 10
+      },
+      {
+        "id": 112,
+        "ten": "Hạt điều rang muối loại 1 (còn vỏ lụa) Happy Nuts 500g",
+        "slug": "hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+        "selling_price": 253800,
+        "original_price": 282000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 782,
+        "discount_percent": 10
+      },
+      {
+        "id": 113,
+        "ten": "Bánh Trung Thu 2025 - Thu An Nhiên (bánh chay hộp 2 bánh 1 trà)",
+        "slug": "banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+        "selling_price": 110700,
+        "original_price": 369000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 472,
+        "discount_percent": 70
+      },
+      {
+        "id": 114,
+        "ten": "Kẹo Quả Sâm không đường Free Suger Ginseng Berry S candy 200g",
+        "slug": "keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g-1.webp",
+        "selling_price": 186750,
+        "original_price": 249000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 187,
+        "discount_percent": 25
+      },
+      {
+        "id": 115,
+        "ten": "Dưỡng mi tế bào gốc C’Choi - Bio Placenta Lash Serum",
+        "slug": "duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-1.webp",
+        "selling_price": 231000,
+        "original_price": 330000,
+        "shop_name": "C'CHOI",
+        "rating": null,
+        "sold": 84,
+        "discount_percent": 30
+      },
+      {
+        "id": 116,
+        "ten": "Yến tổ Nest100 (Hộp 50g + túi)",
+        "slug": "yen-to-nest100-hop-50g-tui",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/yen-to-nest100-hop-50g-tui-1.webp",
+        "selling_price": 3230000,
+        "original_price": 3400000,
+        "shop_name": "NEST100",
+        "rating": null,
+        "sold": 50,
+        "discount_percent": 5
+      },
+      {
+        "id": 117,
+        "ten": "Thực phẩm bảo vệ sức khỏe: Midu MenaQ7 180mcg",
+        "slug": "thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg-1.webp",
+        "selling_price": 234000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 30,
+        "discount_percent": 10
+      },
+      {
+        "id": 118,
+        "ten": "Keo ong xanh Tracybee Propolis Mint & Honey – Giảm đau rát họng",
+        "slug": "keo-ong-xanh-tracybee-propolis-mint-honey",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/keo-ong-xanh-tracybee-propolis-mint-honey-giam-dau-rat-hong-ho-viem-hong-vi-bac-ha-1.webp",
+        "selling_price": 243000,
+        "original_price": 270000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 10
+      },
+      {
+        "id": 119,
+        "ten": "Mật ong Tây Bắc đông trùng hạ thảo X3 (Hũ 240g)",
+        "slug": "mat-ong-tay-bac-dong-trung-ha-thao-x3-hu-240g",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/mat-ong-tay-bac-dong-trung-ha-thao-x3-hu-240g-1.webp",
+        "selling_price": 308000,
+        "original_price": 385000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 20
+      },
+      {
+        "id": 120,
+        "ten": "Tinh dầu tràm tự nhiên ECO - Lọ 30ml",
+        "slug": "tinh-dau-tram-tu-nhien-eco-30ml",
+        "mediaurl": "https://sieuthivina.com/assets/client/images/thumbs/tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml-1.webp",
+        "selling_price": 39000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": null,
+        "sold": 0,
+        "discount_percent": 85
+      }
+    ]
+  },
+  "api_sanphams": {
+    "status": true,
+    "data": [
+      {
+        "id": 101,
+        "ten": "Instax Mini 12",
+        "slug": "instax-mini-12"
+      },
+      {
+        "id": 102,
+        "ten": "Tai nghe XYZ",
+        "slug": "tai-nghe-xyz"
+      },
+      {
+        "id": 201,
+        "ten": "Kem dưỡng ABC",
+        "slug": "kem-duong-abc"
+      },
+      {
+        "id": 202,
+        "ten": "Sữa tắm DEF",
+        "slug": "sua-tam-def"
+      },
+      {
+        "id": 301,
+        "ten": "Máy sấy tóc GHI",
+        "slug": "may-say-toc-ghi"
+      }
+    ]
+  },
+  "api_gift_events": {
+    "status": true,
+    "data": [
+      {
+        "id": 201,
+        "title": "Tặng 1 sản phẩm bách hóa khi mua 3 sản phẩm",
+        "slug": "tang-1-san-pham-bach-hoa-khi-mua-3",
+        "mediaurl": "/assets/images/gifts/gift-1.webp",
+        "valid_until": "2025-12-31T23:59:59Z",
+        "cta_link": "/san-pham?promo=gift1"
+      },
+      {
+        "id": 202,
+        "title": "Tặng quà Trung Thu khi mua 3 sản phẩm",
+        "slug": "tang-qua-trung-thu-khi-mua-3",
+        "mediaurl": "/assets/images/gifts/gift-2.webp",
+        "valid_until": "2025-09-30T23:59:59Z",
+        "cta_link": "/san-pham?promo=mid-autumn"
+      },
+      {
+        "id": 203,
+        "title": "Mua 2 tặng 1 - Siêu tiết kiệm",
+        "slug": "mua-2-tang-1-sieu-tiet-kiem",
+        "mediaurl": "/assets/images/gifts/gift-3.webp",
+        "valid_until": "2025-11-30T23:59:59Z",
+        "cta_link": "/san-pham?promo=buy2get1"
+      }
+    ]
+  },
+  "api_top_brands": {
+    "status": true,
+    "data": [
+      {
+        "id": 301,
+        "name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "slug": "trung-tam-ban-hang-sieu-thi-vina",
+        "logo": "/assets/images/brands/trung-tam-ban-hang-sieu-thi-vina.png",
+        "link": "/trung-tam-ban-hang-sieu-thi-vina"
+      },
+      {
+        "id": 302,
+        "name": "Eco",
+        "slug": "eco",
+        "logo": "/assets/images/brands/eco.jpg",
+        "link": "/eco"
+      },
+      {
+        "id": 303,
+        "name": "Trung Nhân",
+        "slug": "trung-nhan",
+        "logo": "/assets/images/brands/trung-nhan.jpg",
+        "link": "/trung-nhan"
+      },
+      {
+        "id": 304,
+        "name": "Happy Nuts",
+        "slug": "happy-nuts",
+        "logo": "/assets/images/brands/happy-nuts.png",
+        "link": "/thuong-hieu/happy-nuts"
+      }
+    ]
+  },
+  "tukhoas": [
+    {
+      "id": 1,
+      "dulieu": "Chăm sóc cá nhân",
+      "soluot": 151,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-17 01:40:51"
+    },
+    {
+      "id": 2,
+      "dulieu": "Làm đẹp",
+      "soluot": 203,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-17 00:46:56"
+    },
+    {
+      "id": 3,
+      "dulieu": "Tìm kiếm sản phẩm",
+      "soluot": 85,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-17 00:43:33"
+    },
+    {
+      "id": 4,
+      "dulieu": "Thực phâm thức năng",
+      "soluot": 131,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-17 02:11:24"
+    },
+    {
+      "id": 5,
+      "dulieu": "Điện máy",
+      "soluot": 109,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-11-04 10:09:04"
+    },
+    {
+      "id": 6,
+      "dulieu": "Mẹ và bé",
+      "soluot": 60,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-10-02 11:23:58"
+    },
+    {
+      "id": 7,
+      "dulieu": "Gia dụng nhà bếp",
+      "soluot": 43,
+      "dayTao": "2025-10-02 11:23:58",
+      "dayCapNhat": "2025-11-04 10:08:40"
+    },
+    {
+      "id": 8,
+      "dulieu": "máy ảnh",
+      "soluot": 2,
+      "dayTao": "2025-10-17 00:49:03",
+      "dayCapNhat": "2025-10-17 01:17:47"
+    },
+    {
+      "id": 9,
+      "dulieu": "tai nghe",
+      "soluot": 9,
+      "dayTao": "2025-10-17 00:49:11",
+      "dayCapNhat": "2025-10-17 02:47:00"
+    },
+    {
+      "id": 10,
+      "dulieu": "điện thoại",
+      "soluot": 2,
+      "dayTao": "2025-10-17 01:02:14",
+      "dayCapNhat": "2025-10-17 01:30:31"
+    },
+    {
+      "id": 11,
+      "dulieu": "sony",
+      "soluot": 1,
+      "dayTao": "2025-10-17 01:04:53",
+      "dayCapNhat": "2025-10-17 01:04:53"
+    },
+    {
+      "id": 12,
+      "dulieu": "máy tính",
+      "soluot": 1,
+      "dayTao": "2025-10-17 01:30:17",
+      "dayCapNhat": "2025-10-17 01:30:17"
+    }
+  ],
+  "_dev": {
+    "run": "npx json-server --watch mock/db.json --port 3001",
+    "endpoints": [
+      "/sanphams",
+      "/danhmucs",
+      "/api_sanphams"
+    ],
+    "note": "Đảm bảo FRONTEND trỏ tới http://localhost:3001",
+    "next_run": "npm run dev",
+    "env_hint": "Đặt NEXT_PUBLIC_API_URL=http://localhost:3001 trong .env.local",
+    "concurrently_hint": "npm i -D concurrently && npx concurrently \"npm run mock\" \"npm run dev\"",
+    "scripts_suggestion": {
+      "mock": "json-server --watch mock/db.json --port 3001",
+      "dev_all": "concurrently \"npm run mock\" \"npm run dev\""
+    }
+  },
+  "api_sanphams_selection": {
+    "status": true,
+    "data": {
+      "hot_sales": [],
+      "top_categories": [
+        {
+          "id": 1,
+          "ten": "Bách hóa",
+          "slug": "bach-hoa",
+          "sanpham": [
+            {
+              "id": 101,
+              "ten": "Nước giặt OMO Matic Comfort tinh dầu thơm 3.5kg",
+              "slug": "nuoc-giat-omo-matic-comfort-tinh-dau-thom-3-5kg",
+              "hinh_anh": "assets/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+              "gia": {
+                "current": 189000,
+                "before_discount": 215000,
+                "discount_percent": 12
+              },
+              "store": {
+                "name": "Siêu Thị Điện Máy",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.5,
+                "count": 324
+              }
+            },
+            {
+              "id": 102,
+              "ten": "Khăn giấy ăn Pulppy 3 lớp 300 tờ",
+              "slug": "khan-giay-an-pulppy-3-lop-300-to",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+              "gia": {
+                "current": 45000,
+                "before_discount": 55000,
+                "discount_percent": 18
+              },
+              "store": {
+                "name": "Cửa hàng tiện lợi 247",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.7,
+                "count": 156
+              }
+            },
+            {
+              "id": 103,
+              "ten": "Dầu ăn Simply 1 lít",
+              "slug": "dau-an-simply-1-lit",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-2.webp",
+              "gia": {
+                "current": 42000,
+                "before_discount": 50000,
+                "discount_percent": 16
+              },
+              "store": {
+                "name": "Siêu Thị Mini Mart",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.3,
+                "count": 89
+              }
+            },
+            {
+              "id": 104,
+              "ten": "Nước rửa chén sả chanh COME ON là...",
+              "slug": "nuoc-rua-chen-sa-chanh-come-on",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-3.webp",
+              "gia": {
+                "current": 69000,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Nhà Sạch 24/7",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 76
+              }
+            },
+            {
+              "id": 105,
+              "ten": "Nước rửa bát Bio Formula - Bờ và Lô...",
+              "slug": "nuoc-rua-bat-bio-formula",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-4.webp",
+              "gia": {
+                "current": 90000,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Bio Store VN",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 142
+              }
+            },
+            {
+              "id": 106,
+              "ten": "Bột Matcha Gạo Rang Nhật Bản GENLIFE...",
+              "slug": "bot-matcha-gao-rang-nhat-ban",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-5.webp",
+              "gia": {
+                "current": 220800,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Genlife Official",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 17
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "ten": "Thực phẩm - đồ ăn",
+          "slug": "thuc-pham-do-an",
+          "sanpham": [
+            {
+              "id": 201,
+              "ten": "Gạo ST25 túi 5kg",
+              "slug": "gao-st25-tui-5kg",
+              "hinh_anh": "assets/images/thumbs/bot-matcha-gao-rang-nhat-ban-onelife-goi-100g-2.webp",
+              "gia": {
+                "current": 165000,
+                "before_discount": 185000,
+                "discount_percent": 11
+              },
+              "store": {
+                "name": "Gạo Sạch VN",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 512
+              }
+            },
+            {
+              "id": 202,
+              "ten": "Thịt heo xay tươi 500g",
+              "slug": "thit-heo-xay-tuoi-500g",
+              "hinh_anh": "assets/images/thumbs/collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v-1.webp",
+              "gia": {
+                "current": 78000,
+                "before_discount": 85000,
+                "discount_percent": 8
+              },
+              "store": {
+                "name": "Thực Phẩm Tươi Sống",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.6,
+                "count": 234
+              }
+            },
+            {
+              "id": 203,
+              "ten": "Kẹo Quả Sâm không đường Free Sugar",
+              "slug": "keo-qua-sam-khong-duong",
+              "hinh_anh": "assets/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-2.webp",
+              "gia": {
+                "current": 186750,
+                "before_discount": 249000,
+                "discount_percent": 25
+              },
+              "store": {
+                "name": "Kẹo Nhập Khẩu",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 187
+              }
+            },
+            {
+              "id": 204,
+              "ten": "Bánh Trung Thu 2025 - Thu An Nhiên",
+              "slug": "banh-trung-thu-2025",
+              "hinh_anh": "assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+              "gia": {
+                "current": 110700,
+                "before_discount": 369000,
+                "discount_percent": 70
+              },
+              "store": {
+                "name": "Bánh Trung Thu Vina",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 472
+              }
+            },
+            {
+              "id": 205,
+              "ten": "Hạt điều rang muối loại 1 Happy Nuts 500g",
+              "slug": "hat-dieu-rang-muoi-happy-nuts",
+              "hinh_anh": "assets/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+              "gia": {
+                "current": 253800,
+                "before_discount": 282000,
+                "discount_percent": 10
+              },
+              "store": {
+                "name": "Happy Nuts Store",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 782
+              }
+            },
+            {
+              "id": 206,
+              "ten": "Cà phê bào tử Linh Chi phá vách",
+              "slug": "ca-phe-bao-tu-linh-chi",
+              "hinh_anh": "assets/images/thumbs/collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v-3.webp",
+              "gia": {
+                "current": 306000,
+                "before_discount": 340000,
+                "discount_percent": 10
+              },
+              "store": {
+                "name": "Chất Việt Group",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.5,
+                "count": 10300
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "ten": "Thiết bị y tế",
+          "slug": "thiet-bi-y-te",
+          "sanpham": [
+            {
+              "id": 301,
+              "ten": "Máy đo huyết áp Omron HEM-7120",
+              "slug": "may-do-huyet-ap-omron-hem-7120",
+              "hinh_anh": "assets/images/thumbs/product-two-img4.png",
+              "gia": {
+                "current": 650000,
+                "before_discount": 750000,
+                "discount_percent": 13
+              },
+              "store": {
+                "name": "Y Tế Sức Khỏe",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.9,
+                "count": 678
+              }
+            },
+            {
+              "id": 302,
+              "ten": "Nhiệt kế điện tử Microlife",
+              "slug": "nhiet-ke-dien-tu-microlife",
+              "hinh_anh": "assets/images/thumbs/product-two-img5.png",
+              "gia": {
+                "current": 120000,
+                "before_discount": 150000,
+                "discount_percent": 20
+              },
+              "store": {
+                "name": "Y Tế Sức Khỏe",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.7,
+                "count": 345
+              }
+            },
+            {
+              "id": 303,
+              "ten": "Khẩu trang y tế 4 lớp hộp 50 cái",
+              "slug": "khau-trang-y-te-4-lop",
+              "hinh_anh": "assets/images/thumbs/product-two-img6.png",
+              "gia": {
+                "current": 85000,
+                "before_discount": 100000,
+                "discount_percent": 15
+              },
+              "store": {
+                "name": "VinMask Store",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.6,
+                "count": 892
+              }
+            },
+            {
+              "id": 304,
+              "ten": "Máy massage cầm tay 8 đầu",
+              "slug": "may-massage-cam-tay",
+              "hinh_anh": "assets/images/thumbs/product-two-img1.png",
+              "gia": {
+                "current": 320000,
+                "before_discount": 450000,
+                "discount_percent": 29
+              },
+              "store": {
+                "name": "Sức Khỏe 24h",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.5,
+                "count": 234
+              }
+            },
+            {
+              "id": 305,
+              "ten": "Băng cá nhân y tế Urgo 20 miếng",
+              "slug": "bang-ca-nhan-y-te",
+              "hinh_anh": "assets/images/thumbs/product-two-img2.png",
+              "gia": {
+                "current": 35000,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Nhà Thuốc ABC",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 156
+              }
+            },
+            {
+              "id": 306,
+              "ten": "Máy xông mũi họng Omron NE-C28",
+              "slug": "may-xong-mui-hong-omron",
+              "hinh_anh": "assets/images/thumbs/product-two-img3.png",
+              "gia": {
+                "current": 890000,
+                "before_discount": 1200000,
+                "discount_percent": 26
+              },
+              "store": {
+                "name": "Y Tế Sức Khỏe",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.9,
+                "count": 445
+              }
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "ten": "Làm đẹp",
+          "slug": "lam-dep",
+          "sanpham": [
+            {
+              "id": 401,
+              "ten": "Kem dưỡng ẩm Neutrogena 100ml",
+              "slug": "kem-duong-am-neutrogena-100ml",
+              "hinh_anh": "assets/images/thumbs/product-two-img1.png",
+              "gia": {
+                "current": 185000,
+                "before_discount": 220000,
+                "discount_percent": 16
+              },
+              "store": {
+                "name": "Mỹ Phẩm Chính Hãng",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.7,
+                "count": 445
+              }
+            },
+            {
+              "id": 402,
+              "ten": "Sữa rửa mặt Innisfree trà xanh 150ml",
+              "slug": "sua-rua-mat-innisfree",
+              "hinh_anh": "assets/images/thumbs/product-two-img2.png",
+              "gia": {
+                "current": 125000,
+                "before_discount": 150000,
+                "discount_percent": 17
+              },
+              "store": {
+                "name": "Innisfree Official",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 678
+              }
+            },
+            {
+              "id": 403,
+              "ten": "Serum Vitamin C The Ordinary 30ml",
+              "slug": "serum-vitamin-c-the-ordinary",
+              "hinh_anh": "assets/images/thumbs/product-two-img3.png",
+              "gia": {
+                "current": 320000,
+                "before_discount": 380000,
+                "discount_percent": 16
+              },
+              "store": {
+                "name": "The Ordinary VN",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.9,
+                "count": 892
+              }
+            },
+            {
+              "id": 404,
+              "ten": "Mặt nạ giấy Mediheal hộp 10 miếng",
+              "slug": "mat-na-giay-mediheal",
+              "hinh_anh": "assets/images/thumbs/product-two-img4.png",
+              "gia": {
+                "current": 280000,
+                "before_discount": 350000,
+                "discount_percent": 20
+              },
+              "store": {
+                "name": "Mediheal Korea",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 567
+              }
+            },
+            {
+              "id": 405,
+              "ten": "Son môi Maybeline màu đỏ cam",
+              "slug": "son-moi-maybeline",
+              "hinh_anh": "assets/images/thumbs/product-two-img5.png",
+              "gia": {
+                "current": 145000,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Maybeline Official",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.6,
+                "count": 234
+              }
+            },
+            {
+              "id": 406,
+              "ten": "Kem chống nắng Anessa SPF50+ 60ml",
+              "slug": "kem-chong-nang-anessa",
+              "hinh_anh": "assets/images/thumbs/product-two-img6.png",
+              "gia": {
+                "current": 450000,
+                "before_discount": 550000,
+                "discount_percent": 18
+              },
+              "store": {
+                "name": "Anessa Japan",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.9,
+                "count": 1234
+              }
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "ten": "Thực phẩm chức năng",
+          "slug": "thuc-pham-chuc-nang",
+          "sanpham": [
+            {
+              "id": 501,
+              "ten": "Vitamin C 500mg hộp 100 viên",
+              "slug": "vitamin-c-500mg-hop-100-vien",
+              "hinh_anh": "assets/images/thumbs/product-two-img1.png",
+              "gia": {
+                "current": 125000,
+                "before_discount": 150000,
+                "discount_percent": 17
+              },
+              "store": {
+                "name": "Dược Phẩm An Khang",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.6,
+                "count": 289
+              }
+            },
+            {
+              "id": 502,
+              "ten": "Viên uống Collagen DHC Nhật Bản",
+              "slug": "vien-uong-collagen-dhc",
+              "hinh_anh": "assets/images/thumbs/product-two-img2.png",
+              "gia": {
+                "current": 320000,
+                "before_discount": 380000,
+                "discount_percent": 16
+              },
+              "store": {
+                "name": "DHC Official Store",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 567
+              }
+            },
+            {
+              "id": 503,
+              "ten": "Omega 3 Fish Oil 1000mg 200 viên",
+              "slug": "omega-3-fish-oil",
+              "hinh_anh": "assets/images/thumbs/product-two-img3.png",
+              "gia": {
+                "current": 285000,
+                "before_discount": 350000,
+                "discount_percent": 19
+              },
+              "store": {
+                "name": "Nature Made VN",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.7,
+                "count": 445
+              }
+            },
+            {
+              "id": 504,
+              "ten": "Viên uống hỗ trợ tiêu hóa Probiotics",
+              "slug": "vien-uong-probiotics",
+              "hinh_anh": "assets/images/thumbs/product-two-img4.png",
+              "gia": {
+                "current": 450000,
+                "before_discount": 550000,
+                "discount_percent": 18
+              },
+              "store": {
+                "name": "Abbott Nutrition",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.9,
+                "count": 678
+              }
+            },
+            {
+              "id": 505,
+              "ten": "Viên uống bổ mắt Lutein 20mg",
+              "slug": "vien-uong-bo-mat-lutein",
+              "hinh_anh": "assets/images/thumbs/product-two-img5.png",
+              "gia": {
+                "current": 195000,
+                "before_discount": 0,
+                "discount_percent": 0
+              },
+              "store": {
+                "name": "Blackmores VN",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.5,
+                "count": 234
+              }
+            },
+            {
+              "id": 506,
+              "ten": "Sữa bột Ensure Gold 850g",
+              "slug": "sua-bot-ensure-gold",
+              "hinh_anh": "assets/images/thumbs/product-two-img6.png",
+              "gia": {
+                "current": 685000,
+                "before_discount": 750000,
+                "discount_percent": 9
+              },
+              "store": {
+                "name": "Abbott Official",
+                "icon_url": "/assets/images/thumbs/store-icon.png"
+              },
+              "rating": {
+                "average": 4.8,
+                "count": 892
+              }
+            }
+          ]
+        }
+      ],
+      "top_brands": [],
+      "best_products": [],
+      "recommend": [],
+      "default": []
+    }
+  },
+  "api_latest_products": {
+    "status": true,
+    "data": [
+      {
+        "id": 1001,
+        "ten": "Tấm lót Abena Pad (45x45)",
+        "slug": "tam-lot-abena-pad-45x45",
+        "mediaurl": "/assets/images/thumbs/tam-lot-abena-pad-45x45-1.webp",
+        "selling_price": 290000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.5,
+        "sold": 74,
+        "discount_percent": null
+      },
+      {
+        "id": 1002,
+        "ten": "Hũ Hít Thảo Dược Nhị Thiên Đường - Hũ 5g",
+        "slug": "hu-hit-thao-duoc-nhi-thien-duong-hu-5g",
+        "mediaurl": "/assets/images/thumbs/hu-hit-thao-duoc-nhi-thien-duong-hu-5g-1.webp",
+        "selling_price": 42000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.0,
+        "sold": 6,
+        "discount_percent": null
+      },
+      {
+        "id": 1003,
+        "ten": "Máy Xông Khí Dung Cầm Tay Kachi YS35",
+        "slug": "may-xong-khi-dung-cam-tay-kachi-ys35",
+        "mediaurl": "/assets/images/thumbs/may-xong-khi-dung-cam-tay-kachi-ys35-1.webp",
+        "selling_price": 799000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.5,
+        "sold": 3,
+        "discount_percent": null
+      },
+      {
+        "id": 1004,
+        "ten": "Tấm lót giường Abena Pad (giặt được) 85x90cm",
+        "slug": "tam-lot-giuong-abena-pad-giat-duoc-85x90cm",
+        "mediaurl": "/assets/images/thumbs/tam-lot-giuong-abena-pad-giat-duoc-85x90cm-1.webp",
+        "selling_price": 490000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.8,
+        "sold": 193,
+        "discount_percent": null
+      },
+      {
+        "id": 1005,
+        "ten": "Găng lau Abena Wash Gloves (50 miếng/gói)",
+        "slug": "gang-lau-abena-wash-gloves-50-mienggoi",
+        "mediaurl": "/assets/images/thumbs/gang-lau-abena-wash-gloves-50-mienggoi-1.webp",
+        "selling_price": 160000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.2,
+        "sold": 67,
+        "discount_percent": null
+      },
+      {
+        "id": 1006,
+        "ten": "Nước rửa chén sả chanh COME ON",
+        "slug": "nuoc-rua-chen-sa-chanh-come-on",
+        "mediaurl": "/assets/images/thumbs/nuoc-rua-chen-sa-chanh-come-on-1.webp",
+        "selling_price": 69000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.6,
+        "sold": 76,
+        "discount_percent": null
+      },
+      {
+        "id": 1007,
+        "ten": "Bột Matcha Gạo Rang Nhật Bản ONELIFE (Gói 100g)",
+        "slug": "bot-matcha-gao-rang-nhat-ban-onelife-goi-100g",
+        "mediaurl": "/assets/images/thumbs/bot-matcha-gao-rang-nhat-ban-onelife-goi-100g-1.webp",
+        "selling_price": 220800,
+        "original_price": null,
+        "shop_name": "ONELIFE",
+        "rating": 4.3,
+        "sold": 17,
+        "discount_percent": null
+      },
+      {
+        "id": 1008,
+        "ten": "Kẹo Quả Sâm không đường Free Suger Ginseng Berry S candy 200g",
+        "slug": "keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g",
+        "mediaurl": "/assets/images/thumbs/keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g-1.webp",
+        "selling_price": 186750,
+        "original_price": 249000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.7,
+        "sold": 187,
+        "discount_percent": 25
+      },
+      {
+        "id": 1009,
+        "ten": "Hạt điều rang muối loại 1 (còn vỏ lụa) Happy Nuts 500g",
+        "slug": "hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g",
+        "mediaurl": "/assets/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+        "selling_price": 253800,
+        "original_price": 282000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.8,
+        "sold": 782,
+        "discount_percent": 10
+      },
+      {
+        "id": 1010,
+        "ten": "Bánh Trung Thu 2025 - Thu An Nhiên (bánh chay hộp 2 bánh 1 trà)",
+        "slug": "banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra",
+        "mediaurl": "/assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+        "selling_price": 110700,
+        "original_price": 369000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.7,
+        "sold": 472,
+        "discount_percent": 70
+      },
+      {
+        "id": 1011,
+        "ten": "Nước rửa bát Bio Formula - Bơ và Lô Hội (Túi 500ml)",
+        "slug": "nuoc-rua-bat-bio-formula-bo-va-lo-hoi-tui-500ml",
+        "mediaurl": "/assets/images/thumbs/nuoc-rua-bat-bio-formula-bo-va-lo-hoi-tui-500ml-1.webp",
+        "selling_price": 90000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.5,
+        "sold": 142,
+        "discount_percent": null
+      },
+      {
+        "id": 1012,
+        "ten": "Dưỡng mi tế bào gốc C'Choi - Bio Placenta Lash Serum",
+        "slug": "duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum",
+        "mediaurl": "/assets/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-1.webp",
+        "selling_price": 231000,
+        "original_price": 330000,
+        "shop_name": "C'CHOI",
+        "rating": 4.5,
+        "sold": 84,
+        "discount_percent": 30
+      },
+      {
+        "id": 1013,
+        "ten": "Viên uống Bishin Tripeptide Collagen Nhật Bản 60v",
+        "slug": "vien-uong-bishin-tripeptide-collagen-nhat-ban-60v",
+        "mediaurl": "/assets/images/thumbs/vien-uong-bishin-tripeptide-collagen-nhat-ban-60v-1.webp",
+        "selling_price": 500000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.6,
+        "sold": 134,
+        "discount_percent": null
+      },
+      {
+        "id": 1014,
+        "ten": "Collagen thủy phân hỗ trợ Da Móng Tóc Acai Labs Marine Collagen Beauty Australia 90v",
+        "slug": "collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v",
+        "mediaurl": "/assets/images/thumbs/collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v-1.webp",
+        "selling_price": 795000,
+        "original_price": null,
+        "shop_name": "ACACI LABS",
+        "rating": 4.4,
+        "sold": 10,
+        "discount_percent": null
+      },
+      {
+        "id": 1015,
+        "ten": "Thực phẩm bảo vệ sức khỏe: Midu MenaQ7 180mcg",
+        "slug": "thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg",
+        "mediaurl": "/assets/images/thumbs/thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg-1.webp",
+        "selling_price": 234000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.2,
+        "sold": 30,
+        "discount_percent": 10
+      },
+      {
+        "id": 1016,
+        "ten": "Sữa non tổ yến Papamilk Height & Gain giúp tăng cân tăng chiều cao cho Trẻ từ 1-19 tuổi - Lon 830G",
+        "slug": "sua-non-to-yen-papamilk-height-gain-giup-tang-can-tang-chieu-cao-cho-tre-tu-1-19-tuoi-lon-830g",
+        "mediaurl": "/assets/images/thumbs/sua-non-to-yen-papamilk-height-gain-giup-tang-can-tang-chieu-cao-cho-tre-tu-1-19-tuoi-lon-830g-1.webp",
+        "selling_price": 409600,
+        "original_price": 512000,
+        "shop_name": "Papamilk",
+        "rating": 4.1,
+        "sold": 0,
+        "discount_percent": 20
+      },
+      {
+        "id": 1017,
+        "ten": "Tinh dầu tràm tự nhiên ECO - Hỗ trợ giảm ho, cảm cúm, sổ mũi, cảm lạnh (Lọ 30ml)",
+        "slug": "tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml",
+        "mediaurl": "/assets/images/thumbs/tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml-1.webp",
+        "selling_price": 39000,
+        "original_price": 260000,
+        "shop_name": "ECO",
+        "rating": 4.0,
+        "sold": 0,
+        "discount_percent": 85
+      },
+      {
+        "id": 1018,
+        "ten": "Sâm Ngọc Linh trường sinh đỏ (Thùng 24lon)",
+        "slug": "sam-ngoc-linh-truong-sinh-do-thung-24lon",
+        "mediaurl": "/assets/images/thumbs/sam-ngoc-linh-truong-sinh-do-thung-24lon-1.webp",
+        "selling_price": 466560,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.3,
+        "sold": 23,
+        "discount_percent": null
+      }
+    ]
+  },
+  "api_most_interested_products": {
+    "status": true,
+    "data": [
+      {
+        "id": 2001,
+        "ten": "Hạt điều rang muối loại 1 (còn vỏ lụa) Happy Nuts 500g",
+        "slug": "hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g",
+        "mediaurl": "/assets/images/thumbs/hat-dieu-rang-muoi-loai-1-con-vo-lua-happy-nuts-500g-1.webp",
+        "selling_price": 253800,
+        "original_price": 282000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.8,
+        "sold": 782,
+        "discount_percent": 10
+      },
+      {
+        "id": 2002,
+        "ten": "Nước rửa bát Bio Formula - Bơ và Lô Hội",
+        "slug": "nuoc-rua-bat-bio-formula-bo-va-lo-hoi",
+        "mediaurl": "/assets/images/thumbs/nuoc-rua-bat-bio-formula-bo-va-lo-hoi-1.webp",
+        "selling_price": 90000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.5,
+        "sold": 142,
+        "discount_percent": null
+      },
+      {
+        "id": 2003,
+        "ten": "Bánh Trung Thu 2025 - Thu An Nhiên",
+        "slug": "banh-trung-thu-2025-thu-an-nhien",
+        "mediaurl": "/assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-1.webp",
+        "selling_price": 110700,
+        "original_price": 369000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.7,
+        "sold": 472,
+        "discount_percent": 70
+      },
+      {
+        "id": 2004,
+        "ten": "Tấm lót giường Abena Pad (giặt được) 85x90cm",
+        "slug": "tam-lot-giuong-abena-pad-giat-duoc-85x90cm",
+        "mediaurl": "/assets/images/thumbs/tam-lot-giuong-abena-pad-giat-duoc-85x90cm-1.webp",
+        "selling_price": 490000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.8,
+        "sold": 193,
+        "discount_percent": null
+      },
+      {
+        "id": 2005,
+        "ten": "Viên uống Bishin Tripeptide Collagen Nhật Bản 60v",
+        "slug": "vien-uong-bishin-tripeptide-collagen-nhat-ban-60v",
+        "mediaurl": "/assets/images/thumbs/vien-uong-bishin-tripeptide-collagen-nhat-ban-60v-1.webp",
+        "selling_price": 500000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.6,
+        "sold": 134,
+        "discount_percent": null
+      },
+      {
+        "id": 2006,
+        "ten": "Dưỡng mi tế bào gốc C'Choi - Bio Placenta Lash Serum",
+        "slug": "duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum",
+        "mediaurl": "/assets/images/thumbs/duong-mi-te-bao-goc-cchoi-bio-placenta-lash-serum-1.webp",
+        "selling_price": 231000,
+        "original_price": 330000,
+        "shop_name": "C'CHOI",
+        "rating": 4.5,
+        "sold": 84,
+        "discount_percent": 30
+      },
+      {
+        "id": 2007,
+        "ten": "Collagen thủy phân hỗ trợ Da Móng Tóc Acai Labs Marine Collagen Beauty Australia 90v",
+        "slug": "collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v",
+        "mediaurl": "/assets/images/thumbs/collagen-thuy-phan-ho-tro-da-mong-toc-acai-labs-marine-collagen-beauty-australia-90v-1.webp",
+        "selling_price": 795000,
+        "original_price": null,
+        "shop_name": "ACACI LABS",
+        "rating": 4.4,
+        "sold": 10,
+        "discount_percent": null
+      },
+      {
+        "id": 2008,
+        "ten": "Thực phẩm bảo vệ sức khỏe: Midu MenaQ7 180mcg",
+        "slug": "thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg",
+        "mediaurl": "/assets/images/thumbs/thuc-pham-bao-ve-suc-khoe-midu-menaq7-180mcg-1.webp",
+        "selling_price": 234000,
+        "original_price": 260000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.2,
+        "sold": 30,
+        "discount_percent": 10
+      },
+      {
+        "id": 2009,
+        "ten": "Sữa non tổ yến Papamilk Height & Gain giúp tăng cân tăng chiều cao cho Trẻ từ 1-19 tuổi - Lon 830G",
+        "slug": "sua-non-to-yen-papamilk-height-gain-giup-tang-can-tang-chieu-cao-cho-tre-tu-1-19-tuoi-lon-830g",
+        "mediaurl": "/assets/images/thumbs/sua-non-to-yen-papamilk-height-gain-giup-tang-can-tang-chieu-cao-cho-tre-tu-1-19-tuoi-lon-830g-1.webp",
+        "selling_price": 409600,
+        "original_price": 512000,
+        "shop_name": "Papamilk",
+        "rating": 4.1,
+        "sold": 0,
+        "discount_percent": 20
+      },
+      {
+        "id": 2010,
+        "ten": "Tinh dầu tràm tự nhiên ECO - Hỗ trợ giảm ho, cảm cúm, sổ mũi, cảm lạnh (Lọ 30ml)",
+        "slug": "tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml",
+        "mediaurl": "/assets/images/thumbs/tinh-dau-tram-tu-nhien-eco-ho-tro-giam-ho-cam-cum-so-mui-cam-lanh-lo-30ml-1.webp",
+        "selling_price": 39000,
+        "original_price": 260000,
+        "shop_name": "ECO",
+        "rating": 4.0,
+        "sold": 0,
+        "discount_percent": 85
+      },
+      {
+        "id": 2011,
+        "ten": "Găng lau Abena Wash Gloves (50 miếng/gói)",
+        "slug": "gang-lau-abena-wash-gloves-50-mienggoi",
+        "mediaurl": "/assets/images/thumbs/gang-lau-abena-wash-gloves-50-mienggoi-1.webp",
+        "selling_price": 160000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.2,
+        "sold": 67,
+        "discount_percent": null
+      },
+      {
+        "id": 2012,
+        "ten": "Bột Matcha Gạo Rang Nhật Bản ONELIFE (Gói 100g)",
+        "slug": "bot-matcha-gao-rang-nhat-ban-onelife-goi-100g",
+        "mediaurl": "/assets/images/thumbs/bot-matcha-gao-rang-nhat-ban-onelife-goi-100g-1.webp",
+        "selling_price": 220800,
+        "original_price": null,
+        "shop_name": "ONELIFE",
+        "rating": 4.3,
+        "sold": 17,
+        "discount_percent": null
+      },
+      {
+        "id": 2013,
+        "ten": "Kẹo Quả Sâm không đường Free Suger Ginseng Berry S candy 200g",
+        "slug": "keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g",
+        "mediaurl": "/assets/images/thumbs/keo-qua-sam-khong-duong-free-suger-ginseng-berry-s-candy-200g-1.webp",
+        "selling_price": 186750,
+        "original_price": 249000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.7,
+        "sold": 187,
+        "discount_percent": 25
+      },
+      {
+        "id": 2014,
+        "ten": "Máy Xông Khí Dung Cầm Tay Kachi YS35",
+        "slug": "may-xong-khi-dung-cam-tay-kachi-ys35",
+        "mediaurl": "/assets/images/thumbs/may-xong-khi-dung-cam-tay-kachi-ys35-1.webp",
+        "selling_price": 799000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.5,
+        "sold": 3,
+        "discount_percent": null
+      },
+      {
+        "id": 2015,
+        "ten": "Hũ Hít Thảo Dược Nhị Thiên Đường - Hũ 5g",
+        "slug": "hu-hit-thao-duoc-nhi-thien-duong-hu-5g",
+        "mediaurl": "/assets/images/thumbs/hu-hit-thao-duoc-nhi-thien-duong-hu-5g-1.webp",
+        "selling_price": 42000,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.0,
+        "sold": 6,
+        "discount_percent": null
+      },
+      {
+        "id": 2016,
+        "ten": "Bánh Trung Thu 2025 - Thu An Nhiên (bánh chay hộp 2 bánh 1 trà)",
+        "slug": "banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra",
+        "mediaurl": "/assets/images/thumbs/banh-trung-thu-2025-thu-an-nhien-banh-chay-hop-2-banh-1-tra-1.webp",
+        "selling_price": 110700,
+        "original_price": 369000,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.7,
+        "sold": 472,
+        "discount_percent": 70
+      },
+      {
+        "id": 2017,
+        "ten": "Sâm Ngọc Linh trường sinh đỏ (Thùng 24lon)",
+        "slug": "sam-ngoc-linh-truong-sinh-do-thung-24lon",
+        "mediaurl": "/assets/images/thumbs/sam-ngoc-linh-truong-sinh-do-thung-24lon-1.webp",
+        "selling_price": 466560,
+        "original_price": null,
+        "shop_name": "Trung Tâm Bán Hàng Siêu Thị Vina",
+        "rating": 4.3,
+        "sold": 23,
+        "discount_percent": null
+      },
+      {
+        "id": 2018,
+        "ten": "Keo ong xanh Tracybee Propolis Mint & Honey – Giảm đau rát họng, ho, viêm họng (Vị Bạc Hà)",
+        "slug": "keo-ong-xanh-tracybee-propolis-mint-honey-giam-dau-rat-hong-ho-viem-hong-vi-bac-ha",
+        "mediaurl": "/assets/images/thumbs/keo-ong-xanh-tracybee-propolis-mint-honey-giam-dau-rat-hong-ho-viem-hong-vi-bac-ha-1.webp",
+        "selling_price": 243000,
+        "original_price": 270000,
+        "shop_name": "Tracybee",
+        "rating": 4.0,
+        "sold": 0,
+        "discount_percent": 10
+      }
+    ]
+  }
+}
